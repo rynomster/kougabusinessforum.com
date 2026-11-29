@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-29T06:54:37.411Z",
+  "lastUpdated": "2026-11-29T20:18:01.952Z",
   "source": "https://kougabusinessforum.com/rss",
-  "count": 316,
+  "count": 338,
   "events": [
     {
       "title": "Besigheidsfokus at Oase Gemeente at  Oase Gemeente in Jeffreys Bay",
@@ -3478,6 +3478,248 @@
       "month": "DEC",
       "description": "Sat, 5 December 2026 - 10:00 - 12:00",
       "image": "https://9ty9.co.za/wp-content/uploads/2026/11/fountains-5Dec2026.jfif"
+    },
+    {
+      "title": "Surf Boertjie – Live at Jeffreys Bay Craft Brewery (JBCB) at  Jeffreys Bay Craft Brewery (JBCB) in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/surf-boertjie-live-at-jeffreys-bay-craft-brewery-jbcb/",
+      "guid": "https://9ty9.co.za/events/surf-boertjie-live-at-jeffreys-bay-craft-brewery-jbcb/",
+      "pubDate": "Sat, 05 Dec 2026 10:00:00 +0000",
+      "dateStr": "2026-12-05",
+      "day": "05",
+      "month": "DEC",
+      "description": "Sat, 5 December 2026 - 12:00 - 14:00",
+      "image": "images/events/JBCB-5Dec2026.jpg"
+    },
+    {
+      "title": "Saturday Afternoon Summer Sessions with Just Us at The J Bar at  The J-Bar in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/saturday-afternoon-summer-sessions-with-just-us-at-the-j-bar/",
+      "guid": "https://9ty9.co.za/events/saturday-afternoon-summer-sessions-with-just-us-at-the-j-bar/",
+      "pubDate": "Sat, 05 Dec 2026 12:00:00 +0000",
+      "dateStr": "2026-12-05",
+      "day": "05",
+      "month": "DEC",
+      "description": "Sat, 5 December 2026 - 14:00 - 17:00",
+      "image": "images/events/JBar-5Dec2026.jpeg"
+    },
+    {
+      "title": "The Gqeberha Sessions - Southern Pulse 2026 at  The Music Kitchen in Gqeberha",
+      "link": "https://9ty9.co.za/events/the-gqeberha-sessions-southern-pulse-2026/",
+      "guid": "https://9ty9.co.za/events/the-gqeberha-sessions-southern-pulse-2026/",
+      "pubDate": "Sat, 05 Dec 2026 13:00:00 +0000",
+      "dateStr": "2026-12-05",
+      "day": "05",
+      "month": "DEC",
+      "description": "Sat, 5 December 2026 - 15:00 - 23:59",
+      "image": "images/events/Music-Kitchen-5Dec2026.jpeg"
+    },
+    {
+      "title": "Carols by Candlelight at Grill and Company at  Grill and Company in Humansdorp",
+      "link": "https://9ty9.co.za/events/carols-by-candlelight-at-grill-and-company/",
+      "guid": "https://9ty9.co.za/events/carols-by-candlelight-at-grill-and-company/",
+      "pubDate": "Sat, 05 Dec 2026 16:00:00 +0000",
+      "dateStr": "2026-12-05",
+      "day": "05",
+      "month": "DEC",
+      "description": "Sat, 5 December 2026 - 18:00 - 21:00",
+      "image": "https://9ty9.co.za/wp-content/uploads/2026/11/Grill-Company-5Dec2026.jfif"
+    },
+    {
+      "title": "Minimal 6330 at  Jeffreys Bay Craft Brewery (JBCB) in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/minimal-6330/",
+      "guid": "https://9ty9.co.za/events/minimal-6330/",
+      "pubDate": "Sat, 05 Dec 2026 16:00:00 +0000",
+      "dateStr": "2026-12-05",
+      "day": "05",
+      "month": "DEC",
+      "description": "Sat, 5 December 2026 - Sun, 6 December 2026 - 18:00 - 02:00",
+      "image": "images/events/JBCB-5Dec2026.jpg"
+    },
+    {
+      "title": "Karaoke at Fergo&#039;s Rhythm Bar at  Fergo’s Rhythm Bar in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/karaoke-at-fergos-rhythm-bar-2026-02-14-2026-02-21-2026-02-28-2026-03-07-2026-03-14-2026-03-21-2026-03-28-2026-04-04-2026-04-11-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-202-28-2026-12-05/",
+      "guid": "https://9ty9.co.za/events/karaoke-at-fergos-rhythm-bar-2026-02-14-2026-02-21-2026-02-28-2026-03-07-2026-03-14-2026-03-21-2026-03-28-2026-04-04-2026-04-11-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-202-28-2026-12-05/",
+      "pubDate": "Sat, 05 Dec 2026 17:00:00 +0000",
+      "dateStr": "2026-12-05",
+      "day": "05",
+      "month": "DEC",
+      "description": "Sat, 5 December 2026 - 19:00 - 23:59",
+      "image": "images/events/Karaoke-Dec2026.jpeg"
+    },
+    {
+      "title": "6312 Amazing Race for Hospice at  St. Francis Brewing Co. in St. Francis Bay",
+      "link": "https://9ty9.co.za/events/6312-amazing-race-for-hospice/",
+      "guid": "https://9ty9.co.za/events/6312-amazing-race-for-hospice/",
+      "pubDate": "Sun, 06 Dec 2026 06:30:00 +0000",
+      "dateStr": "2026-12-06",
+      "day": "06",
+      "month": "DEC",
+      "description": "Sun, 6 December 2026 - 08:30 - 14:00",
+      "image": "images/events/Amazing-Race-6Dec2026.jpg"
+    },
+    {
+      "title": "Crossways Village Market at  Crossways Village Market in Thornhill",
+      "link": "https://9ty9.co.za/events/crossways-village-market-2026-12-06/",
+      "guid": "https://9ty9.co.za/events/crossways-village-market-2026-12-06/",
+      "pubDate": "Sun, 06 Dec 2026 07:00:00 +0000",
+      "dateStr": "2026-12-06",
+      "day": "06",
+      "month": "DEC",
+      "description": "Sun, 6 December 2026 - 09:00 - 14:00",
+      "image": "https://9ty9.co.za/wp-content/uploads/2026/01/Crossways-6Dec2026.jfif"
+    },
+    {
+      "title": "Live Music with DJ Dave at Mingle Market at  Gamtoos Ferry Hotel in Gamtoos",
+      "link": "https://9ty9.co.za/events/live-music-with-dj-dave-at-mingle-market-4/",
+      "guid": "https://9ty9.co.za/events/live-music-with-dj-dave-at-mingle-market-4/",
+      "pubDate": "Sun, 06 Dec 2026 07:00:00 +0000",
+      "dateStr": "2026-12-06",
+      "day": "06",
+      "month": "DEC",
+      "description": "Sun, 6 December 2026 - 09:00 - 14:00",
+      "image": "images/events/DJ-Dave-20Dec2026.jpg"
+    },
+    {
+      "title": "Mingle Market at The Ferry Hotel at  Gamtoos Ferry Hotel in Gamtoos",
+      "link": "https://9ty9.co.za/events/mingle-market-at-the-ferry-hotel/",
+      "guid": "https://9ty9.co.za/events/mingle-market-at-the-ferry-hotel/",
+      "pubDate": "Sun, 06 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-06",
+      "day": "06",
+      "month": "DEC",
+      "description": "Sun, 6 December 2026 - 10:00 - 15:00",
+      "image": "images/events/Mingle-6Dec2026.jpg"
+    },
+    {
+      "title": "Norm-Hudlin Trails Whimsical Miniature Hunt at  Norm Hudlin Trails in Kragga Kamma Rd",
+      "link": "https://9ty9.co.za/events/norm-hudlin-trails-whimsical-miniature-hunt/",
+      "guid": "https://9ty9.co.za/events/norm-hudlin-trails-whimsical-miniature-hunt/",
+      "pubDate": "Sun, 06 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-06",
+      "day": "06",
+      "month": "DEC",
+      "description": "Sun, 6 December 2026 - 10:00 - 12:00",
+      "image": "https://9ty9.co.za/wp-content/uploads/2026/11/Norm-Hudlin-6Dec2026.jfif"
+    },
+    {
+      "title": "Vernon Live at Thornhill Hotel at  Thornhill Hotel in Thornhill",
+      "link": "https://9ty9.co.za/events/vernon-live-at-thornhill-hotel-2-2026-04-19-2026-04-26-2026-05-03-2026-05-10-2026-05-17-2026-05-24-2026-05-31-2026-06-07-2026-06-14-2026-06-21-2026-06-28-2026-07-05-2026-07-12-2026-07-19-29-2026-12-06/",
+      "guid": "https://9ty9.co.za/events/vernon-live-at-thornhill-hotel-2-2026-04-19-2026-04-26-2026-05-03-2026-05-10-2026-05-17-2026-05-24-2026-05-31-2026-06-07-2026-06-14-2026-06-21-2026-06-28-2026-07-05-2026-07-12-2026-07-19-29-2026-12-06/",
+      "pubDate": "Sun, 06 Dec 2026 09:00:00 +0000",
+      "dateStr": "2026-12-06",
+      "day": "06",
+      "month": "DEC",
+      "description": "Sun, 6 December 2026 - 11:00 - 15:00",
+      "image": "images/events/Vernon-Thornhill2.jpg"
+    },
+    {
+      "title": "Just Jane Live at Jeffreys Bay Craft Brewery at  Jeffreys Bay Craft Brewery (JBCB) in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/just-jane-live-at-jeffreys-bay-craft-brewery/",
+      "guid": "https://9ty9.co.za/events/just-jane-live-at-jeffreys-bay-craft-brewery/",
+      "pubDate": "Sun, 06 Dec 2026 12:00:00 +0000",
+      "dateStr": "2026-12-06",
+      "day": "06",
+      "month": "DEC",
+      "description": "Sun, 6 December 2026 - 14:00 - 17:00",
+      "image": "images/events/JBCB-20Dec2026.jpg"
+    },
+    {
+      "title": "Sami Hall: Why I&#039;m Still Single (and Other Stupid Questions) at  Centrestage in Gqeberha",
+      "link": "https://9ty9.co.za/events/sami-hall-why-im-still-single-and-other-stupid-questions/",
+      "guid": "https://9ty9.co.za/events/sami-hall-why-im-still-single-and-other-stupid-questions/",
+      "pubDate": "Sun, 06 Dec 2026 12:00:00 +0000",
+      "dateStr": "2026-12-06",
+      "day": "06",
+      "month": "DEC",
+      "description": "Sun, 6 December 2026 - 14:00 - 16:30",
+      "image": "images/events/1006130_0.jpg"
+    },
+    {
+      "title": "Properties on Show in Jeffreys Bay and Surrounds at   in",
+      "link": "https://9ty9.co.za/events/properties-on-show-in-jeffreys-bay-and-surrounds-2026-12-06/",
+      "guid": "https://9ty9.co.za/events/properties-on-show-in-jeffreys-bay-and-surrounds-2026-12-06/",
+      "pubDate": "Sun, 06 Dec 2026 13:00:00 +0000",
+      "dateStr": "2026-12-06",
+      "day": "06",
+      "month": "DEC",
+      "description": "Sun, 6 December 2026 - 15:00 - 17:00",
+      "image": "images/events/PropOnShowEvent.jpg"
+    },
+    {
+      "title": "Kiddies Painting at Oppi Spektrum at  Oppi Spektrum Coffee Shop in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/kiddies-painting-at-oppi-spektrum-2/",
+      "guid": "https://9ty9.co.za/events/kiddies-painting-at-oppi-spektrum-2/",
+      "pubDate": "Mon, 07 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-07",
+      "day": "07",
+      "month": "DEC",
+      "description": "Mon, 7 December 2026 - 10:00 - 11:30",
+      "image": "images/events/Oppi-28Dec2026.jpg"
+    },
+    {
+      "title": "Paint Your Own Tote Bag at Oppi Spektrum at  Oppi Spektrum Coffee Shop in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/paint-your-own-tote-bag-at-oppi-spektrum/",
+      "guid": "https://9ty9.co.za/events/paint-your-own-tote-bag-at-oppi-spektrum/",
+      "pubDate": "Tue, 08 Dec 2026 07:00:00 +0000",
+      "dateStr": "2026-12-08",
+      "day": "08",
+      "month": "DEC",
+      "description": "Tue, 8 December 2026 - 09:00 - 11:30",
+      "image": "images/events/Oppi-8Dec2026.jpg"
+    },
+    {
+      "title": "Expressive Arts Christmas Workshop with Evi at Suikerbossie at  Suikerbossie in Kabeljous",
+      "link": "https://9ty9.co.za/events/expressive-arts-christmas-workshop-with-evi-at-suikerbossie/",
+      "guid": "https://9ty9.co.za/events/expressive-arts-christmas-workshop-with-evi-at-suikerbossie/",
+      "pubDate": "Tue, 08 Dec 2026 08:15:00 +0000",
+      "dateStr": "2026-12-08",
+      "day": "08",
+      "month": "DEC",
+      "description": "Tue, 8 December 2026 - 10:15 - 14:00",
+      "image": "images/events/Suikerbossie-8Dec2026.jpg"
+    },
+    {
+      "title": "Die Voortrekkers - Jeffreysbaai at  Evangeliese Gereformeerde (EG) Kerk Jeffreysbaai in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/die-voortrekkers-jeffreysbaai-17/",
+      "guid": "https://9ty9.co.za/events/die-voortrekkers-jeffreysbaai-17/",
+      "pubDate": "Tue, 08 Dec 2026 15:15:00 +0000",
+      "dateStr": "2026-12-08",
+      "day": "08",
+      "month": "DEC",
+      "description": "Tue, 8 December 2026 - 17:15 - 18:15",
+      "image": "images/events/Voortrekkers.jfif"
+    },
+    {
+      "title": "Quiz Night Final at St. Francis Links at  St. Francis Links Clubhouse in St. Francis Bay",
+      "link": "https://9ty9.co.za/events/quiz-night-final-at-st-francis-links/",
+      "guid": "https://9ty9.co.za/events/quiz-night-final-at-st-francis-links/",
+      "pubDate": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "dateStr": "2026-12-08",
+      "day": "08",
+      "month": "DEC",
+      "description": "Tue, 8 December 2026 - 18:00 - 20:00",
+      "image": "images/events/St-Francis-Links-8Dec2026.jfif"
+    },
+    {
+      "title": "Friends of the Library Bookstore at  Newton Community Hall in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/friends-of-the-library-bookstore-2026-02-04-2026-02-06-2026-02-11-2026-02-13-2026-02-18-2026-02-20-2026-02-25-2026-02-27-2026-03-04-2026-03-06-2026-03-11-2026-03-13-2026-03-18-2026-03-20-04-2026-12-09/",
+      "guid": "https://9ty9.co.za/events/friends-of-the-library-bookstore-2026-02-04-2026-02-06-2026-02-11-2026-02-13-2026-02-18-2026-02-20-2026-02-25-2026-02-27-2026-03-04-2026-03-06-2026-03-11-2026-03-13-2026-03-18-2026-03-20-04-2026-12-09/",
+      "pubDate": "Wed, 09 Dec 2026 07:00:00 +0000",
+      "dateStr": "2026-12-09",
+      "day": "09",
+      "month": "DEC",
+      "description": "Wed, 9 December 2026 - 09:00 - 12:00",
+      "image": "images/events/Friends-of-the-Library.jpg"
+    },
+    {
+      "title": "JBay Feesmark at NG Kerk, Da Gama Road at  NG Gemeente Jeffreysbaai - Da Gama kampus in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/jbay-feesmark-3/",
+      "guid": "https://9ty9.co.za/events/jbay-feesmark-3/",
+      "pubDate": "Wed, 09 Dec 2026 07:00:00 +0000",
+      "dateStr": "2026-12-09",
+      "day": "09",
+      "month": "DEC",
+      "description": "Wed, 9 December 2026 - Sat, 12 December 2026 - 09:00 - 18:00",
+      "image": "https://9ty9.co.za/wp-content/uploads/2026/10/NG-DaGama-22Dec2026.jfif"
     }
   ]
 }
