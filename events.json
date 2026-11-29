@@ -1,41 +1,8 @@
 {
-  "lastUpdated": "2026-11-28T19:51:06.667Z",
+  "lastUpdated": "2026-11-29T06:54:37.411Z",
   "source": "https://kougabusinessforum.com/rss",
-  "count": 315,
+  "count": 316,
   "events": [
-    {
-      "title": "A Travel Through Times: Solo Exhibition by Annette Kamfer at  Art on Target in Gqeberha",
-      "link": "https://9ty9.co.za/events/a-travel-through-times-solo-exhibition-by-annette-kamfer/",
-      "guid": "https://9ty9.co.za/events/a-travel-through-times-solo-exhibition-by-annette-kamfer/",
-      "pubDate": "Thu, 29 Oct 2026 07:00:00 +0000",
-      "dateStr": "2026-10-29",
-      "day": "29",
-      "month": "OCT",
-      "description": "Thu, 29 October 2026 - Fri, 30 October 2026 - 09:00 - 16:00",
-      "image": "images/events/Art-on-Target-7Nov2026.jpg"
-    },
-    {
-      "title": "Home Affairs Coming to You at Caravan Park Pellsrus at  Pellsrus in Caravan Park in Pellsrus",
-      "link": "https://9ty9.co.za/events/home-affairs-coming-to-you-at-caravan-park-pellsrus/",
-      "guid": "https://9ty9.co.za/events/home-affairs-coming-to-you-at-caravan-park-pellsrus/",
-      "pubDate": "Thu, 29 Oct 2026 07:00:00 +0000",
-      "dateStr": "2026-10-29",
-      "day": "29",
-      "month": "OCT",
-      "description": "Thu, 29 October 2026 - 09:00 - 15:00",
-      "image": "images/events/KLM-29Oct2026.jfif"
-    },
-    {
-      "title": "Live Music with Just Jane at The Irish Pub and Grill at  Irish Pub and Grill in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/live-music-with-just-jane-at-the-irish-pub-and-grill/",
-      "guid": "https://9ty9.co.za/events/live-music-with-just-jane-at-the-irish-pub-and-grill/",
-      "pubDate": "Thu, 29 Oct 2026 16:00:00 +0000",
-      "dateStr": "2026-10-29",
-      "day": "29",
-      "month": "OCT",
-      "description": "Thu, 29 October 2026 - 18:00 - 21:00",
-      "image": "images/events/Irish-Pub-29Oct2026.jpeg"
-    },
     {
       "title": "Besigheidsfokus at Oase Gemeente at  Oase Gemeente in Jeffreys Bay",
       "link": "https://9ty9.co.za/events/besigheidsfokus-at-oase-gemeente/",
@@ -3467,6 +3434,50 @@
       "month": "DEC",
       "description": "Sat, 5 December 2026 - 09:00 - 13:00",
       "image": null
+    },
+    {
+      "title": "Van Stadens River Farmers Market and Auction at  van Stadens River Farmers’ Association - Fitches Corner in Gqeberha",
+      "link": "https://9ty9.co.za/events/van-stadens-river-farmers-market-and-auction-2026-01-03-2026-02-07-2026-03-07-2026-04-04-2026-05-02-2026-06-06-2026-07-04-2026-08-01-2026-09-05-2026-10-03-2026-11-07-2026-12-05/",
+      "guid": "https://9ty9.co.za/events/van-stadens-river-farmers-market-and-auction-2026-01-03-2026-02-07-2026-03-07-2026-04-04-2026-05-02-2026-06-06-2026-07-04-2026-08-01-2026-09-05-2026-10-03-2026-11-07-2026-12-05/",
+      "pubDate": "Sat, 05 Dec 2026 07:00:00 +0000",
+      "dateStr": "2026-12-05",
+      "day": "05",
+      "month": "DEC",
+      "description": "Sat, 5 December 2026 - 09:00 - 15:00",
+      "image": "images/events/Farmers-Market-and-Auction.jpg"
+    },
+    {
+      "title": "RHBC Booze Run 2026 at  Richmond Hill Brewing Co in Gqeberha",
+      "link": "https://9ty9.co.za/events/rhbc-booze-run-2026/",
+      "guid": "https://9ty9.co.za/events/rhbc-booze-run-2026/",
+      "pubDate": "Sat, 05 Dec 2026 07:30:00 +0000",
+      "dateStr": "2026-12-05",
+      "day": "05",
+      "month": "DEC",
+      "description": "Sat, 5 December 2026 - 09:30 - 14:30",
+      "image": "images/events/RHBC-Booze-Run-5Dec2026.jpg"
+    },
+    {
+      "title": "Windsong Bohemian Market at  Windsong Bohemian Market in Gqeberha",
+      "link": "https://9ty9.co.za/events/windsong-bohemian-market-2026-12-05/",
+      "guid": "https://9ty9.co.za/events/windsong-bohemian-market-2026-12-05/",
+      "pubDate": "Sat, 05 Dec 2026 07:30:00 +0000",
+      "dateStr": "2026-12-05",
+      "day": "05",
+      "month": "DEC",
+      "description": "Sat, 5 December 2026 - 09:30 - 14:00",
+      "image": "images/events/Windsong-19Dec2026.jpg"
+    },
+    {
+      "title": "Gingerbread House Competition at Fountains Mall at  Fountains Mall in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/gingerbread-house-competition-at-fountains-mall/",
+      "guid": "https://9ty9.co.za/events/gingerbread-house-competition-at-fountains-mall/",
+      "pubDate": "Sat, 05 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-05",
+      "day": "05",
+      "month": "DEC",
+      "description": "Sat, 5 December 2026 - 10:00 - 12:00",
+      "image": "https://9ty9.co.za/wp-content/uploads/2026/11/fountains-5Dec2026.jfif"
     }
   ]
 }
