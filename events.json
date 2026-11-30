@@ -1,206 +1,8 @@
 {
-  "lastUpdated": "2026-11-29T20:18:01.952Z",
+  "lastUpdated": "2026-11-30T07:39:59.226Z",
   "source": "https://kougabusinessforum.com/rss",
-  "count": 338,
+  "count": 322,
   "events": [
-    {
-      "title": "Besigheidsfokus at Oase Gemeente at  Oase Gemeente in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/besigheidsfokus-at-oase-gemeente/",
-      "guid": "https://9ty9.co.za/events/besigheidsfokus-at-oase-gemeente/",
-      "pubDate": "Fri, 30 Oct 2026 05:00:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 07:00 - 08:00",
-      "image": "images/events/Oase-30Oct2026.jpeg"
-    },
-    {
-      "title": "Besigheidsfokus at Oase Gemeente at  Oase Gemeente in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/besigheidsfokus-at-oase-gemeente-2/",
-      "guid": "https://9ty9.co.za/events/besigheidsfokus-at-oase-gemeente-2/",
-      "pubDate": "Fri, 30 Oct 2026 05:00:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 07:00 - 08:00",
-      "image": "images/events/Oase-30Oct2026.jfif"
-    },
-    {
-      "title": "Friends of the Library Bookstore at  Newton Community Hall in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/friends-of-the-library-bookstore-2026-02-04-2026-02-06-2026-02-11-2026-02-13-2026-02-18-2026-02-20-2026-02-25-2026-02-27-2026-03-04-2026-03-06-2026-03-11-2026-03-13-2026-03-18-2026-03-20-28-2026-10-30/",
-      "guid": "https://9ty9.co.za/events/friends-of-the-library-bookstore-2026-02-04-2026-02-06-2026-02-11-2026-02-13-2026-02-18-2026-02-20-2026-02-25-2026-02-27-2026-03-04-2026-03-06-2026-03-11-2026-03-13-2026-03-18-2026-03-20-28-2026-10-30/",
-      "pubDate": "Fri, 30 Oct 2026 07:00:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 09:00 - 12:00",
-      "image": "images/events/Friends-of-the-Library.jpg"
-    },
-    {
-      "title": "Susters se Kosverkoping at Gereformeerde Kerk Jeffreysbaai at  Gereformeerde Kerk - Jeffreysbaai in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/susters-se-kosverkoping-at-gereformeerde-kerk-jeffreysbaai/",
-      "guid": "https://9ty9.co.za/events/susters-se-kosverkoping-at-gereformeerde-kerk-jeffreysbaai/",
-      "pubDate": "Fri, 30 Oct 2026 08:30:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 10:30 - 11:00",
-      "image": "images/events/GKJBay-30Oct2026.jpg"
-    },
-    {
-      "title": "Fish Fridays at Joe Fish at  Joe Fish Restaurant and Bar in Cape St. Francis",
-      "link": "https://9ty9.co.za/events/fish-fridays-at-joe-fish/",
-      "guid": "https://9ty9.co.za/events/fish-fridays-at-joe-fish/",
-      "pubDate": "Fri, 30 Oct 2026 09:00:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 11:00 - 20:00",
-      "image": "images/events/Joe-Fish-Friday-Special.jpg"
-    },
-    {
-      "title": "JBGC 80 Years: President vs Captain – Par 3 at  Jeffreys Bay Golf Club in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/jbgc-80-years-president-vs-captain-par-3/",
-      "guid": "https://9ty9.co.za/events/jbgc-80-years-president-vs-captain-par-3/",
-      "pubDate": "Fri, 30 Oct 2026 12:00:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 14:00 - 18:30",
-      "image": "images/events/JBGC-30Oct2026.jfif"
-    },
-    {
-      "title": "Suikerbossie Night Market: Celebrate Spring at  Suikerbossie in Kabeljous",
-      "link": "https://9ty9.co.za/events/suikerbossie-night-market-celebrate-spring/",
-      "guid": "https://9ty9.co.za/events/suikerbossie-night-market-celebrate-spring/",
-      "pubDate": "Fri, 30 Oct 2026 14:00:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 16:00 - 20:00",
-      "image": "images/events/Suikerbossie-30Oct2026.jpeg"
-    },
-    {
-      "title": "Friday Happy Hour at PiliPili at  PiliPili in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/friday-happy-hour-at-pilipili/",
-      "guid": "https://9ty9.co.za/events/friday-happy-hour-at-pilipili/",
-      "pubDate": "Fri, 30 Oct 2026 15:00:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 17:00 - 18:00",
-      "image": "images/events/PiliPili-Friday-Cocktails.jfif"
-    },
-    {
-      "title": "What&#039;s Good In The Hood at  What&#039;s Good In The Hood in Gqeberha",
-      "link": "https://9ty9.co.za/events/whats-good-in-the-hood-2026-02-06-2026-02-27-2026-03-06-2026-03-27-2026-04-03-2026-04-24-2026-05-01-2026-05-29-2026-06-05-2026-06-26-2026-07-03-2026-07-31-2026-08-07-2026-08-28-2026-09-0-02-2026-10-30/",
-      "guid": "https://9ty9.co.za/events/whats-good-in-the-hood-2026-02-06-2026-02-27-2026-03-06-2026-03-27-2026-04-03-2026-04-24-2026-05-01-2026-05-29-2026-06-05-2026-06-26-2026-07-03-2026-07-31-2026-08-07-2026-08-28-2026-09-0-02-2026-10-30/",
-      "pubDate": "Fri, 30 Oct 2026 15:00:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 17:00 - 21:00",
-      "image": "images/events/Whats-Good-In-The-Hood-31Dec2026.jpg"
-    },
-    {
-      "title": "Date Night Special at Grill and Company at  Grill and Company in Humansdorp",
-      "link": "https://9ty9.co.za/events/date-night-special-at-grill-and-company/",
-      "guid": "https://9ty9.co.za/events/date-night-special-at-grill-and-company/",
-      "pubDate": "Fri, 30 Oct 2026 16:00:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 18:00 - 21:00",
-      "image": "images/events/Grill-Company-30Oct2026.jpg"
-    },
-    {
-      "title": "Just Us Live at The J-Bar at  The J-Bar in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/just-us-live-at-the-j-bar/",
-      "guid": "https://9ty9.co.za/events/just-us-live-at-the-j-bar/",
-      "pubDate": "Fri, 30 Oct 2026 16:00:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 18:00 - 21:00",
-      "image": "images/events/J-Bar-30Oct2026.jfif"
-    },
-    {
-      "title": "DJ Dave at Anchor Down at  Anchor Down in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/dj-dave-at-anchor-down/",
-      "guid": "https://9ty9.co.za/events/dj-dave-at-anchor-down/",
-      "pubDate": "Fri, 30 Oct 2026 17:00:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 19:00 - 23:59",
-      "image": "images/events/Anchor-Down-30Oct2026.jpg"
-    },
-    {
-      "title": "Jennifer Zamudio: Hartklop – Pure Lekkerte at  Centrestage in Gqeberha",
-      "link": "https://9ty9.co.za/events/jennifer-zamudio-hartklop-pure-lekkerte/",
-      "guid": "https://9ty9.co.za/events/jennifer-zamudio-hartklop-pure-lekkerte/",
-      "pubDate": "Fri, 30 Oct 2026 17:00:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 19:00 - 22:30",
-      "image": "images/events/0867824_0.jpeg"
-    },
-    {
-      "title": "LIGHTHOUSE: The Music of James Taylor ft Lallie Claasen and his Band at  The Music Kitchen in Gqeberha",
-      "link": "https://9ty9.co.za/events/lighthouse-the-music-of-james-taylor-ft-lallie-claasen-and-his-band/",
-      "guid": "https://9ty9.co.za/events/lighthouse-the-music-of-james-taylor-ft-lallie-claasen-and-his-band/",
-      "pubDate": "Fri, 30 Oct 2026 17:30:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 19:30 - 22:30",
-      "image": "images/events/540be7ece85e41b0b76cbf066d60f965.jpeg"
-    },
-    {
-      "title": "Dual Frequency Live at Quayside Pub at  Quayside Pub in St. Francis Bay",
-      "link": "https://9ty9.co.za/events/dual-frequency-live-at-quayside-pub/",
-      "guid": "https://9ty9.co.za/events/dual-frequency-live-at-quayside-pub/",
-      "pubDate": "Fri, 30 Oct 2026 18:00:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 20:00 - 23:00",
-      "image": "images/events/Quayside-30Oct2026.jpg"
-    },
-    {
-      "title": "Fergos Halloween with Rawflex DJs at  Fergo’s Rhythm Bar in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/fergos-halloween-with-rawflex-djs/",
-      "guid": "https://9ty9.co.za/events/fergos-halloween-with-rawflex-djs/",
-      "pubDate": "Fri, 30 Oct 2026 18:00:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - Sat, 31 October 2026 - 20:00 - 02:00",
-      "image": "images/events/Fergos-30Oct2026.jpeg"
-    },
-    {
-      "title": "Die Kospot Friday Braai Dag - 400g Kerrie Lamstjops at  Die Kospot in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/die-kospot-friday-braai-dag-400g-kerrie-lamstjops/",
-      "guid": "https://9ty9.co.za/events/die-kospot-friday-braai-dag-400g-kerrie-lamstjops/",
-      "pubDate": "Fri, 30 Oct 2026 09:00:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 11:00 - 13:00",
-      "image": "images/events/Kospot1-30Oct2026.jfif"
-    },
-    {
-      "title": "Die Kospot Friday Special - Hong Kong Hoender and Beef Lasagna at  Die Kospot in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/die-kospot-friday-special-hong-kong-hoender-and-beef-lasagna/",
-      "guid": "https://9ty9.co.za/events/die-kospot-friday-special-hong-kong-hoender-and-beef-lasagna/",
-      "pubDate": "Fri, 30 Oct 2026 09:00:00 +0000",
-      "dateStr": "2026-10-30",
-      "day": "30",
-      "month": "OCT",
-      "description": "Fri, 30 October 2026 - 11:00 - 13:00",
-      "image": "images/events/Kospot2-30Oct2026.jfif"
-    },
     {
       "title": "JBGC 80 Years: President vs Captain – IPS at  Jeffreys Bay Golf Club in Jeffreys Bay",
       "link": "https://9ty9.co.za/events/jbgc-80-years-president-vs-captain-ips/",
@@ -3227,6 +3029,17 @@
       "image": "images/events/Oppi-28Dec2026.jpg"
     },
     {
+      "title": "Die Kospot Monday Special - Chicken Schnitzel, Bobotie and Tamatie Bredie at  Die Kospot in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/die-kospot-monday-special-chicken-schnitzel-bobotie-and-tamatie-bredie/",
+      "guid": "https://9ty9.co.za/events/die-kospot-monday-special-chicken-schnitzel-bobotie-and-tamatie-bredie/",
+      "pubDate": "Mon, 30 Nov 2026 09:00:00 +0000",
+      "dateStr": "2026-11-30",
+      "day": "30",
+      "month": "NOV",
+      "description": "Mon, 30 November 2026 - 11:00 - 13:00",
+      "image": "images/events/Kospot-30Nov2026.jpeg"
+    },
+    {
       "title": "December Holiday Club at Educare at  Educare in Jeffreys Bay",
       "link": "https://9ty9.co.za/events/december-holiday-club-at-educare/",
       "guid": "https://9ty9.co.za/events/december-holiday-club-at-educare/",
@@ -3720,6 +3533,17 @@
       "month": "DEC",
       "description": "Wed, 9 December 2026 - Sat, 12 December 2026 - 09:00 - 18:00",
       "image": "https://9ty9.co.za/wp-content/uploads/2026/10/NG-DaGama-22Dec2026.jfif"
+    },
+    {
+      "title": "PJ Powers: Behind the Voice, Songs and Stories from the Road at  The Music Kitchen in Gqeberha",
+      "link": "https://9ty9.co.za/events/pj-powers-behind-the-voice-songs-and-stories-from-the-road/",
+      "guid": "https://9ty9.co.za/events/pj-powers-behind-the-voice-songs-and-stories-from-the-road/",
+      "pubDate": "Wed, 09 Dec 2026 17:30:00 +0000",
+      "dateStr": "2026-12-09",
+      "day": "09",
+      "month": "DEC",
+      "description": "Wed, 9 December 2026 - 19:30 - 21:30",
+      "image": "images/events/6f4ac688a2c041bca0ffd98b52f24ae1.jpeg"
     }
   ]
 }
