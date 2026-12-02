@@ -944,12 +944,13 @@
       "category": "tourism",
       "location": "kouga-wide",
       "description": "Connecting our Community — Within 99 km of Jeffreys Bay. Residents often rely on WhatsApp and Facebook groups to share local information — but those spaces aren’t always accessible to everyone, especially visitors to the area. 9ty9 was created to bridge that gap: a free, web-based platform open to locals, visitors, and businesses alike. Here, anyone can discover and share local Activities, Events, Holiday Accommodation, Businesses, Services, and Community — all in one easy, device-friendly, accessible space.",
-      "contact": "0768232038",
+      "contact": "768232038",
       "email": "9ty9coza@proton.me",
       "website": "https://9ty9.co.za",
       "logo": "images/members/9ty9-logo.png",
       "icon": "building",
-      "verified": true
+      "verified": true,
+      "membership_year": "2027"
     }
   ]
 }
