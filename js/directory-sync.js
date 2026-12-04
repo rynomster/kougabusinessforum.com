@@ -4,6 +4,34 @@ const path = require('path');
 const CSV_FILE = process.env.CSV_FILE || path.join(__dirname, '..', 'directory_raw.csv');
 const OUTPUT_FILE = path.join(__dirname, '..', 'directory.json');
 
+function normalizeBusinessName(value) {
+  return String(value || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+function normalizeWebsite(value) {
+  return String(value || '').trim().toLowerCase()
+    .replace(/^https?:\/\//, '')
+    .replace(/^www\./, '')
+    .replace(/\/+$/, '');
+}
+
+function mergeMembershipImports(sheetListings, membershipListings) {
+  const merged = [...sheetListings];
+  const names = new Set(merged.map(listing => normalizeBusinessName(listing.name)).filter(Boolean));
+  const websites = new Set(merged.map(listing => normalizeWebsite(listing.website)).filter(Boolean));
+
+  for (const listing of membershipListings) {
+    const name = normalizeBusinessName(listing.name);
+    const website = normalizeWebsite(listing.website);
+    if ((name && names.has(name)) || (website && websites.has(website))) continue;
+    merged.push(listing);
+    if (name) names.add(name);
+    if (website) websites.add(website);
+  }
+
+  return merged;
+}
+
 /**
  * Parses a CSV string into a 2D array of strings.
  * Properly handles quoted fields, escaped double quotes (""), commas inside quotes,
@@ -99,13 +127,21 @@ function syncDirectory() {
     return obj;
   });
 
-  const outputData = { listings: data };
+  let membershipListings = [];
+  if (fs.existsSync(OUTPUT_FILE)) {
+    const currentDirectory = JSON.parse(fs.readFileSync(OUTPUT_FILE, 'utf8'));
+    membershipListings = (currentDirectory.listings || [])
+      .filter(listing => listing.source === 'membership_application');
+  }
+
+  const outputListings = mergeMembershipImports(data, membershipListings);
+  const outputData = { listings: outputListings };
   fs.writeFileSync(OUTPUT_FILE, JSON.stringify(outputData, null, 2) + '\n');
-  console.log(`✓ Directory sync successful. ${data.length} listings saved to ${OUTPUT_FILE}`);
+  console.log(`✓ Directory sync successful. ${outputListings.length} listings saved to ${OUTPUT_FILE}`);
 }
 
 if (require.main === module) {
   syncDirectory();
 }
 
-module.exports = { parseCsv, syncDirectory };
+module.exports = { mergeMembershipImports, parseCsv, syncDirectory };

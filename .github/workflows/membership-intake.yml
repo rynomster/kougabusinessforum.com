@@ -1,0 +1,47 @@
+name: Review 2027 Membership Applications
+
+on:
+  schedule:
+    # FormSubmit retains API submissions for 30 days; check once a day.
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  prepare-review-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Retrieve FormSubmit applications and prepare review files
+        run: node scripts/import-membership-submissions.js
+        env:
+          FORMSUBMIT_API_KEY: ${{ secrets.FORMSUBMIT_API_KEY }}
+
+      - name: Open or update the membership review pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: automation/membership-intake-2027
+          delete-branch: false
+          commit-message: 'Prepare 2027 membership applications for review'
+          title: 'Review new 2027 membership applications'
+          body: |
+            FormSubmit application data has been prepared as directory changes.
+
+            Review the business details and confirm payment with KBF before merging. New or updated entries are unverified by default; set `verified` to `true` only after payment and details are confirmed. Applicant contact details are deliberately excluded from generated files.
+
+            Logo files submitted as FormSubmit email attachments are not available through FormSubmit's submissions API. Add those manually from the application email if needed. Logos provided by public URL are downloaded into `images/members/` and referenced by the proposed listing.
+          add-paths: |
+            directory.json
+            images/members/**
+            membership-intake/processed-submissions.json
