@@ -1,63 +1,8 @@
 {
-  "lastUpdated": "2026-12-03T06:50:29.596Z",
+  "lastUpdated": "2026-12-04T07:42:05.577Z",
   "source": "https://kougabusinessforum.com/rss",
-  "count": 320,
+  "count": 321,
   "events": [
-    {
-      "title": "Welcome Sign Board Painting Workshop at Oppi Spektrum Coffee Shop at  Oppi Spektrum Coffee Shop in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/welcome-sign-board-painting-workshop-at-oppi-spektrum-coffee-shop/",
-      "guid": "https://9ty9.co.za/events/welcome-sign-board-painting-workshop-at-oppi-spektrum-coffee-shop/",
-      "pubDate": "Tue, 03 Nov 2026 10:00:00 +0000",
-      "dateStr": "2026-11-03",
-      "day": "03",
-      "month": "NOV",
-      "description": "Tue, 3 November 2026 - 12:00 - 14:00",
-      "image": "images/events/Oppi-3Nov2026.jfif"
-    },
-    {
-      "title": "Die Voortrekkers - Jeffreysbaai at  Evangeliese Gereformeerde (EG) Kerk Jeffreysbaai in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/die-voortrekkers-jeffreysbaai-12/",
-      "guid": "https://9ty9.co.za/events/die-voortrekkers-jeffreysbaai-12/",
-      "pubDate": "Tue, 03 Nov 2026 15:15:00 +0000",
-      "dateStr": "2026-11-03",
-      "day": "03",
-      "month": "NOV",
-      "description": "Tue, 3 November 2026 - 17:15 - 18:15",
-      "image": "images/events/Voortrekkers.jfif"
-    },
-    {
-      "title": "Quiz Night at St. Francis Links at  St. Francis Links in St. Francis Bay",
-      "link": "https://9ty9.co.za/events/quiz-night-at-st-francis-links/",
-      "guid": "https://9ty9.co.za/events/quiz-night-at-st-francis-links/",
-      "pubDate": "Tue, 03 Nov 2026 16:00:00 +0000",
-      "dateStr": "2026-11-03",
-      "day": "03",
-      "month": "NOV",
-      "description": "Tue, 3 November 2026 - 18:00 - 20:00",
-      "image": "images/events/St-Francis-Links-8Dec2026.jfif"
-    },
-    {
-      "title": "Die Kospot Tuesday Special - Chicken Lasagna, Lamsribbetjie and Chips and Soet-Suur Varknek at  Die Kospot in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/die-kospot-tuesday-special-chicken-lasagna-lamsribbetjie-and-chips-and-soet-suur-varknek/",
-      "guid": "https://9ty9.co.za/events/die-kospot-tuesday-special-chicken-lasagna-lamsribbetjie-and-chips-and-soet-suur-varknek/",
-      "pubDate": "Tue, 03 Nov 2026 09:00:00 +0000",
-      "dateStr": "2026-11-03",
-      "day": "03",
-      "month": "NOV",
-      "description": "Tue, 3 November 2026 - 11:00 - 13:00",
-      "image": "images/events/Kospot-3Nov2026.jfif"
-    },
-    {
-      "title": "Karaoke with Deevine Entertainment at The J Bar at  The J-Bar in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/karaoke-with-deevine-entertainment-at-the-j-bar/",
-      "guid": "https://9ty9.co.za/events/karaoke-with-deevine-entertainment-at-the-j-bar/",
-      "pubDate": "Tue, 03 Nov 2026 17:00:00 +0000",
-      "dateStr": "2026-11-03",
-      "day": "03",
-      "month": "NOV",
-      "description": "Tue, 3 November 2026 - 19:00 - 21:00",
-      "image": "images/events/JBar-3Nov2026.jfif"
-    },
     {
       "title": "2026 Local Government Elections at  Kouga in Kouga",
       "link": "https://9ty9.co.za/events/2026-local-government-elections/",
@@ -3095,6 +3040,17 @@
       "image": "images/events/IMG-20260725-WA0016.jpg"
     },
     {
+      "title": "Die Kospot Friday Special - Kerriehoender, Maalvleispastei and Gebakte Lamstjops at  Die Kospot in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/die-kospot-friday-special-kerriehoender-maalvleispastei-and-gebakte-lamstjops/",
+      "guid": "https://9ty9.co.za/events/die-kospot-friday-special-kerriehoender-maalvleispastei-and-gebakte-lamstjops/",
+      "pubDate": "Fri, 04 Dec 2026 09:00:00 +0000",
+      "dateStr": "2026-12-04",
+      "day": "04",
+      "month": "DEC",
+      "description": "Fri, 4 December 2026 - 11:00 - 13:00",
+      "image": "images/events/Kospot-4Dec2026.jpeg"
+    },
+    {
       "title": "NMBS Closed - Nelson Mandela Bay Surfriders at Seal Point at  Seal Point in Cape St. Francis",
       "link": "https://9ty9.co.za/events/nmbs-closed-nelson-mandela-bay-surfriders-at-seal-point/",
       "guid": "https://9ty9.co.za/events/nmbs-closed-nelson-mandela-bay-surfriders-at-seal-point/",
@@ -3313,6 +3269,61 @@
       "month": "DEC",
       "description": "Sat, 5 December 2026 - 10:00 - 16:00",
       "image": "images/events/JBCB-6Dec2026.jpeg"
+    },
+    {
+      "title": "Zwartenbosch Open Golf Day at  Zwartenbosch Golf Club in Humansdorp",
+      "link": "https://9ty9.co.za/events/zwartenbosch-open-golf-day/",
+      "guid": "https://9ty9.co.za/events/zwartenbosch-open-golf-day/",
+      "pubDate": "Sat, 05 Dec 2026 07:00:00 +0000",
+      "dateStr": "2026-12-05",
+      "day": "05",
+      "month": "DEC",
+      "description": "Sat, 5 December 2026 - 09:00 - 17:00",
+      "image": "images/events/Zwartenbosch-5Dec2026.jpg"
+    },
+    {
+      "title": "Jeffrey&#039;s Bay Badminton Club Fundraiser Auction and Fun Day at  Savoy Hotel Pub &amp; Grill Jeffrey’s Bay in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/jeffreys-bay-badminton-club-fundraiser-auction-and-fun-day/",
+      "guid": "https://9ty9.co.za/events/jeffreys-bay-badminton-club-fundraiser-auction-and-fun-day/",
+      "pubDate": "Sat, 05 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-05",
+      "day": "05",
+      "month": "DEC",
+      "description": "Sat, 5 December 2026 - 10:00 - 14:00",
+      "image": "images/events/Savoy-5Dec2026.jpeg"
+    },
+    {
+      "title": "Your Saturday Sushi Fix at PiliPili at  PiliPili in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/your-saturday-sushi-fix-at-pilipili/",
+      "guid": "https://9ty9.co.za/events/your-saturday-sushi-fix-at-pilipili/",
+      "pubDate": "Sat, 05 Dec 2026 09:00:00 +0000",
+      "dateStr": "2026-12-05",
+      "day": "05",
+      "month": "DEC",
+      "description": "Sat, 5 December 2026 - 11:00 - 21:00",
+      "image": "images/events/img_2_1787359189364.jpg"
+    },
+    {
+      "title": "Black Sheep Bistro - Saturday Specials at  Black Sheep Bistro in Aston Bay",
+      "link": "https://9ty9.co.za/events/black-sheep-bistro-saturday-specials/",
+      "guid": "https://9ty9.co.za/events/black-sheep-bistro-saturday-specials/",
+      "pubDate": "Sat, 05 Dec 2026 10:00:00 +0000",
+      "dateStr": "2026-12-05",
+      "day": "05",
+      "month": "DEC",
+      "description": "Sat, 5 December 2026 - 12:00 - 21:00",
+      "image": "images/events/Blach-Sheep-Bistro-Saturday-Specials2.jfif"
+    },
+    {
+      "title": "Thornhill Library: Spelling Bee and Outdoor Games at  Thornhill Library in Loerie",
+      "link": "https://9ty9.co.za/events/thornhill-library-spelling-bee-and-outdoor-games/",
+      "guid": "https://9ty9.co.za/events/thornhill-library-spelling-bee-and-outdoor-games/",
+      "pubDate": "Sat, 05 Dec 2026 11:00:00 +0000",
+      "dateStr": "2026-12-05",
+      "day": "05",
+      "month": "DEC",
+      "description": "Sat, 5 December 2026 - 13:00 - 15:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
     },
     {
       "title": "6312 Amazing Race for Hospice at  St. Francis Brewing Co. in St. Francis Bay",
