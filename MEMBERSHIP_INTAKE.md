@@ -2,7 +2,7 @@
 
 ## Application and payment flow
 
-The membership page sends application fields to `info@kougabusinessforum.com` through FormSubmit. Applicants then return to the page and choose a PayFast plan. KBF must confirm payment and review the proposed public listing before publishing it.
+The membership page sends application fields to `info@kougabusinessforum.com` through FormSubmit. Applicants then return to the page and choose a PayFast plan. The importer prepares proposed entries in `directory.json`; KBF must confirm payment and review the listing before merging the PR, which publishes the changes.
 
 - Annual renewal stays at R1,200 for all of 2027.
 - New annual members pay R1,200 in January. From February onward the new-member price is R100 per remaining membership month. The current month is included when payment is made before the 20th.
@@ -21,9 +21,11 @@ The membership page sends application fields to `info@kougabusinessforum.com` th
 
 ## Scheduled review pull request
 
-The workflow checks FormSubmit once daily because the API archive retains submissions for 30 days. New submissions with `form_type=membership_2027` and directory consent become JSON proposals under `membership-intake/2027/proposals/`. When a public logo URL is provided, the image is downloaded into `membership-intake/2027/logos/`. The workflow opens or updates one review PR. It does not edit `directory.json` or publish a listing.
+The workflow checks FormSubmit once daily because the API archive retains submissions for 30 days. New submissions with `form_type=membership_2027` and directory consent create or update consented business listings in `directory.json`. When a public logo URL is provided, the image is downloaded into `images/members/` and referenced by that listing. Applicant contact details are not written into repository files. The workflow opens or updates one review PR; the listing becomes public only when KBF reviews and merges it.
 
-Reviewers should check the business details, inspect the logo, and confirm payment with KBF before promoting a proposal to the public directory. Applications that only include an uploaded attachment are marked for manual logo review because FormSubmit's submissions API does not expose uploaded files.
+Reviewers should check the business details, inspect the logo, and confirm payment with KBF before merging. New or renewed entries start with `verified: false`; set it to `true` in the PR only after confirming payment and details. Applications that only include an uploaded attachment require a manual logo update because FormSubmit's submissions API does not expose uploaded files.
+
+Membership-imported listings carry an internal `source` marker. The Google Sheets sync preserves those entries unless the same business is present in the sheet, in which case the sheet row takes precedence and is not duplicated.
 
 Logo URLs must be direct public HTTPS links to PNG, JPG, or WebP files, must not redirect, and must return an image no larger than 5 MB. This is a limitation of the automated import; applicants can still upload a logo file for KBF to review by email.
 

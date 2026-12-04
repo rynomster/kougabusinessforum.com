@@ -36,12 +36,12 @@ jobs:
           commit-message: 'Prepare 2027 membership applications for review'
           title: 'Review new 2027 membership applications'
           body: |
-            FormSubmit application data has been converted into review proposals.
+            FormSubmit application data has been prepared as directory changes.
 
-            Review the business details and confirm payment with KBF before promoting any proposal into the public directory. Contact details are deliberately excluded from this pull request.
+            Review the business details and confirm payment with KBF before merging. New or updated entries are unverified by default; set `verified` to `true` only after payment and details are confirmed. Applicant contact details are deliberately excluded from generated files.
 
-            Logo files submitted as FormSubmit email attachments are not available through FormSubmit's submissions API. Those proposals are marked for manual logo review. Logos provided by public URL are downloaded into this branch for review.
+            Logo files submitted as FormSubmit email attachments are not available through FormSubmit's submissions API. Add those manually from the application email if needed. Logos provided by public URL are downloaded into `images/members/` and referenced by the proposed listing.
           add-paths: |
-            membership-intake/2027/proposals/**
-            membership-intake/2027/logos/**
+            directory.json
+            images/members/**
             membership-intake/processed-submissions.json

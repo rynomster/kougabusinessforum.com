@@ -9,8 +9,8 @@ const net = require('node:net');
 const API_KEY = process.env.FORMSUBMIT_API_KEY;
 const REPO_ROOT = path.resolve(__dirname, '..');
 const TRACKING_FILE = path.join(REPO_ROOT, 'membership-intake', 'processed-submissions.json');
-const PROPOSAL_DIR = path.join(REPO_ROOT, 'membership-intake', '2027', 'proposals');
-const LOGO_DIR = path.join(REPO_ROOT, 'membership-intake', '2027', 'logos');
+const DIRECTORY_FILE = path.join(REPO_ROOT, 'directory.json');
+const LOGO_DIR = path.join(REPO_ROOT, 'images', 'members');
 const MAX_LOGO_BYTES = 5 * 1024 * 1024;
 
 const CATEGORY_MAP = {
@@ -49,7 +49,6 @@ function fingerprintFor(submission, data) {
   const identity = [
     submission.form_url || '',
     submittedAt,
-    clean(data.email, 254).toLowerCase(),
     clean(data.business_name || data.businessName, 180).toLowerCase()
   ].join('|');
   return crypto.createHash('sha256').update(identity).digest('hex');
@@ -146,7 +145,7 @@ async function downloadLogo(logoUrl, slug, suffix) {
     if (error.code !== 'EEXIST') throw error;
     await fs.writeFile(path.join(LOGO_DIR, fileName), bytes);
   });
-  return `membership-intake/2027/logos/${fileName}`;
+  return `images/members/${fileName}`;
 }
 
 function locationValue(value) {
@@ -160,6 +159,32 @@ function locationValue(value) {
     'kouga-wide / other': 'kouga-wide'
   };
   return mapped[normalized] || slugify(normalized);
+}
+
+function normalizeBusinessName(value) {
+  return clean(value, 180).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+function normalizeWebsite(value) {
+  return clean(value, 2048).toLowerCase().replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/\/+$/, '');
+}
+
+function findMatchingListing(listings, business) {
+  const name = normalizeBusinessName(business.name);
+  const website = normalizeWebsite(business.website);
+  return listings.find(listing =>
+    normalizeBusinessName(listing.name) === name ||
+    (website && normalizeWebsite(listing.website) === website)
+  );
+}
+
+async function readJson(filePath, fallback) {
+  try {
+    return JSON.parse(await fs.readFile(filePath, 'utf8'));
+  } catch (error) {
+    if (error.code === 'ENOENT') return fallback;
+    throw error;
+  }
 }
 
 async function fetchSubmissions() {
@@ -178,19 +203,20 @@ async function fetchSubmissions() {
 async function main() {
   if (!API_KEY) throw new Error('Set the FORMSUBMIT_API_KEY GitHub Actions secret before running this importer.');
 
-  const [submissions, tracking] = await Promise.all([
+  const [submissions, tracking, directory] = await Promise.all([
     fetchSubmissions(),
-    fs.readFile(TRACKING_FILE, 'utf8').then(JSON.parse).catch(error => {
-      if (error.code === 'ENOENT') return { fingerprints: [] };
-      throw error;
-    })
+    readJson(TRACKING_FILE, { fingerprints: [] }),
+    readJson(DIRECTORY_FILE, { listings: [] })
   ]);
 
   const processed = new Set(tracking.fingerprints || []);
   const newFingerprints = [];
   let imported = 0;
-
-  await fs.mkdir(PROPOSAL_DIR, { recursive: true });
+  const listings = Array.isArray(directory.listings) ? directory.listings : [];
+  const existingIds = listings
+    .map(listing => Number.parseInt(listing.id, 10))
+    .filter(Number.isFinite);
+  let nextId = Math.max(1000, ...existingIds) + 1;
 
   for (const submission of submissions) {
     const data = submission.form_data || {};
@@ -207,49 +233,55 @@ async function main() {
     const fingerprint = fingerprintFor(submission, data);
     if (processed.has(fingerprint)) continue;
 
-    const slug = slugify(name);
     const suffix = fingerprint.slice(0, 8);
     const logoUrl = clean(data.logo_url, 2048);
     let logoPath = '';
-    let logoStatus = 'not_provided';
     if (logoUrl) {
-      logoPath = await downloadLogo(logoUrl, slug, suffix);
-      logoStatus = 'downloaded_from_public_url';
-    } else {
-      logoStatus = 'check_application_email_for_uploaded_logo';
+      logoPath = await downloadLogo(logoUrl, slugify(name), suffix);
     }
 
-    const submittedAtValue = submission.submitted_at?.date || submission.submitted_at || '';
-    const submittedAt = new Date(submittedAtValue);
-    const proposal = {
-      status: 'pending_kbf_review',
-      membershipYear: '2027',
-      submittedAt: Number.isNaN(submittedAt.getTime()) ? clean(submittedAtValue, 80) : submittedAt.toISOString(),
-      business: {
-        name,
-        category: CATEGORY_MAP[clean(data.category, 40).toLowerCase()] || 'other',
-        location: locationValue(data.location),
-        website: clean(data.website, 2048),
-        description: clean(data.description, 500),
-        logo: logoPath
-      },
-      logoStatus,
-      reviewNote: 'Confirm membership and payment before promoting this proposal into the public directory.'
+    const business = {
+      name,
+      category: CATEGORY_MAP[clean(data.category, 40).toLowerCase()] || 'other',
+      location: locationValue(data.location),
+      description: clean(data.description, 500),
+      website: clean(data.website, 2048)
     };
+    const existing = findMatchingListing(listings, business);
+    const updatedListing = {
+      ...(existing || {}),
+      id: existing?.id || String(nextId++),
+      name: business.name,
+      category: business.category,
+      location: business.location,
+      verified: false,
+      membership_year: '2027',
+      source: 'membership_application'
+    };
+    if (business.description) updatedListing.description = business.description;
+    else if (!existing) updatedListing.description = '';
+    if (business.website) updatedListing.website = business.website;
+    else if (!existing) updatedListing.website = '';
+    if (logoPath) updatedListing.logo = logoPath;
 
-    const proposalPath = path.join(PROPOSAL_DIR, `${slug}-${suffix}.json`);
-    await fs.writeFile(proposalPath, `${JSON.stringify(proposal, null, 2)}\n`);
+    const directoryIndex = listings.findIndex(listing =>
+      String(listing.id) === String(updatedListing.id) || findMatchingListing([listing], business)
+    );
+    if (directoryIndex >= 0) listings[directoryIndex] = updatedListing;
+    else listings.push(updatedListing);
+
     newFingerprints.push(fingerprint);
     imported += 1;
   }
 
   if (newFingerprints.length) {
     await fs.mkdir(path.dirname(TRACKING_FILE), { recursive: true });
+    await fs.writeFile(DIRECTORY_FILE, `${JSON.stringify({ ...directory, listings }, null, 2)}\n`);
     const fingerprints = [...processed, ...newFingerprints].sort();
     await fs.writeFile(TRACKING_FILE, `${JSON.stringify({ fingerprints }, null, 2)}\n`);
   }
 
-  console.log(`Prepared ${imported} new 2027 membership proposal(s).`);
+  console.log(`Prepared ${imported} 2027 directory change(s) for review.`);
 }
 
 main().catch(error => fail(error.message));

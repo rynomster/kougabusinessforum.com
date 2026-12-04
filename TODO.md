@@ -33,7 +33,7 @@
 |----|------|-----------|-------|
 | T40 | Update 2027 membership plans | 2026-12-04 | Keep R1,200 renewal; retain new-member proration from February; keep R200 + R100/month |
 | T41 | Route membership and contact forms through FormSubmit | 2026-12-04 | Applications include optional logo file and public logo URL; emails go to info@kougabusinessforum.com |
-| T42 | Add automated membership review PR workflow | 2026-12-04 | Daily FormSubmit API importer creates privacy-conscious proposal files and downloads public logo URLs |
+| T42 | Add automated membership review PR workflow | 2026-12-04 | Daily FormSubmit API importer proposes consented directory entries and downloads public logo URLs for a review PR |
 
 ### Sprint 8: Documentation Refactor (June 2026)
 | ID | Task | Completed | Notes |
