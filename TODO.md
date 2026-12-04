@@ -22,7 +22,7 @@
 | P5b | Implement PayFast webhook/sync | 🟡 Medium | ⏳ Pending | Depends on P5a |
 | P6 | Confirm real social media URLs | 🟢 Low | ⏳ Waiting on client | Replace placeholders in footer |
 | P10 | Configure `GOOGLE_SHEET_ID` secret | 🟡 Medium | ⏳ Waiting on client | Activate directory auto-sync workflow |
-| P11 | Activate FormSubmit and configure `FORMSUBMIT_API_KEY` | 🟡 Medium | ⏳ Waiting on client | Confirm `info@kougabusinessforum.com` on first submission, request its API key, and add it as a GitHub Actions secret |
+| P11 | Activate FormSubmit and configure `FORMSUBMIT_API_KEY` | 🟡 Medium | ⏳ Waiting on client | Review and merge PR #1569; confirm `info@kougabusinessforum.com`, request its API key, and add it as a GitHub Actions secret |
 
 ---
 
