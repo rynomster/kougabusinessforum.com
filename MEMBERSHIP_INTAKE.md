@@ -25,6 +25,8 @@ The workflow checks FormSubmit once daily because the API archive retains submis
 
 Reviewers should check the business details, inspect the logo, and confirm payment with KBF before merging. New or renewed entries start with `verified: false`; set it to `true` in the PR only after confirming payment and details. Applications that only include an uploaded attachment require a manual logo update because FormSubmit's submissions API does not expose uploaded files.
 
+The review PR includes a tab-separated copy-paste row for each proposed or updated business. After payment and details are confirmed, paste the row into the matching Google Sheets columns in this order: name, category, location, description, website, logo. The row contains public directory data only and follows the proposed listing, including any downloaded logo path.
+
 Membership-imported listings carry an internal `source` marker. The Google Sheets sync preserves those entries unless the same business is present in the sheet, in which case the sheet row takes precedence and is not duplicated.
 
 Logo URLs must be direct public HTTPS links to PNG, JPG, or WebP files, must not redirect, and must return an image no larger than 5 MB. This is a limitation of the automated import; applicants can still upload a logo file for KBF to review by email.

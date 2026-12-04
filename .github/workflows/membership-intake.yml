@@ -28,6 +28,7 @@ jobs:
           FORMSUBMIT_API_KEY: ${{ secrets.FORMSUBMIT_API_KEY }}
 
       - name: Open or update the membership review pull request
+        id: cpr
         uses: peter-evans/create-pull-request@v7
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -40,8 +41,78 @@ jobs:
 
             Review the business details and confirm payment with KBF before merging. New or updated entries are unverified by default; set `verified` to `true` only after payment and details are confirmed. Applicant contact details are deliberately excluded from generated files.
 
+            <!-- sheet-rows:start -->
+            <!-- sheet-rows:end -->
+
             Logo files submitted as FormSubmit email attachments are not available through FormSubmit's submissions API. Add those manually from the application email if needed. Logos provided by public URL are downloaded into `images/members/` and referenced by the proposed listing.
           add-paths: |
             directory.json
             images/members/**
             membership-intake/processed-submissions.json
+
+      - name: Add copy-paste rows for Google Sheets
+        if: steps.cpr.outputs.pull-request-number != ''
+        uses: actions/github-script@v7
+        env:
+          PULL_NUMBER: ${{ steps.cpr.outputs.pull-request-number }}
+        with:
+          script: |
+            const pullNumber = Number(process.env.PULL_NUMBER);
+            const pull = await github.rest.pulls.get({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: pullNumber
+            });
+
+            async function readDirectory(ref) {
+              const result = await github.rest.repos.getContent({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                path: 'directory.json',
+                ref
+              });
+              return JSON.parse(Buffer.from(result.data.content, 'base64').toString('utf8'));
+            }
+
+            const [baseDirectory, proposedDirectory] = await Promise.all([
+              readDirectory(pull.data.base.sha),
+              readDirectory(pull.data.head.sha)
+            ]);
+            const baseListings = new Map((baseDirectory.listings || []).map(item => [String(item.id), item]));
+            const changedListings = (proposedDirectory.listings || []).filter(item => {
+              if (item.source !== 'membership_application') return false;
+              return JSON.stringify(baseListings.get(String(item.id)) || null) !== JSON.stringify(item);
+            });
+
+            const cell = value => String(value || '').replace(/[\t\r\n]+/g, ' ').trim();
+            const lines = changedListings.map(item => [
+              item.name,
+              item.category,
+              item.location,
+              item.description,
+              item.website,
+              item.logo
+            ].map(cell).join('\t'));
+            const copyBlock = lines.length
+              ? `Paste these tab-separated rows into the matching Google Sheets columns in this order: name, category, location, description, website, logo.\n\n\`\`\`text\n${lines.join('\n')}\n\`\`\``
+              : 'No new directory rows are pending for the sheet.';
+
+            const start = '<!-- sheet-rows:start -->';
+            const end = '<!-- sheet-rows:end -->';
+            const body = pull.data.body || '';
+            const startIndex = body.indexOf(start);
+            const endIndex = body.indexOf(end);
+            if (startIndex < 0 || endIndex < startIndex) {
+              core.setFailed('The membership PR body is missing its Google Sheets row markers.');
+              return;
+            }
+
+            const updatedBody = `${body.slice(0, startIndex + start.length)}\n\n${copyBlock}\n\n${body.slice(endIndex)}`;
+            if (updatedBody !== body) {
+              await github.rest.pulls.update({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                pull_number: pullNumber,
+                body: updatedBody
+              });
+            }
