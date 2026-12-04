@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-04T07:42:05.577Z",
+  "lastUpdated": "2026-12-04T20:37:52.005Z",
   "source": "https://kougabusinessforum.com/rss",
-  "count": 321,
+  "count": 324,
   "events": [
     {
       "title": "2026 Local Government Elections at  Kouga in Kouga",
@@ -3445,6 +3445,39 @@
       "month": "DEC",
       "description": "Sun, 6 December 2026 - 17:00 - 20:00",
       "image": "https://9ty9.co.za/wp-content/uploads/2026/12/Legends-2Jan2027.jfif"
+    },
+    {
+      "title": "Sunday Lunch at Suikerbossie Family Restaurant at  Suikerbossie in Kabeljous",
+      "link": "https://9ty9.co.za/events/sunday-lunch-at-suikerbossie-family-restaurant/",
+      "guid": "https://9ty9.co.za/events/sunday-lunch-at-suikerbossie-family-restaurant/",
+      "pubDate": "Sun, 06 Dec 2026 09:00:00 +0000",
+      "dateStr": "2026-12-06",
+      "day": "06",
+      "month": "DEC",
+      "description": "Sun, 6 December 2026 - 11:00 - 15:00",
+      "image": "images/events/Suikerbossie-Sunday-Lunch.jpeg"
+    },
+    {
+      "title": "Die Kospot Sunday Special - Lamsboud, Roast Beef, Tamatie Hoender and Spesiale Etes at  Die Kospot in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/die-kospot-sunday-special-lamsboud-roast-beef-tamatie-hoender-and-spesiale-etes/",
+      "guid": "https://9ty9.co.za/events/die-kospot-sunday-special-lamsboud-roast-beef-tamatie-hoender-and-spesiale-etes/",
+      "pubDate": "Sun, 06 Dec 2026 10:00:00 +0000",
+      "dateStr": "2026-12-06",
+      "day": "06",
+      "month": "DEC",
+      "description": "Sun, 6 December 2026 - 12:00 - 15:00",
+      "image": "images/events/Kospot-6Dec2026.jpeg"
+    },
+    {
+      "title": "Sunday Lunch at De Viswijf at  De Viswijf in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/sunday-lunch-at-de-viswijf/",
+      "guid": "https://9ty9.co.za/events/sunday-lunch-at-de-viswijf/",
+      "pubDate": "Sun, 06 Dec 2026 10:00:00 +0000",
+      "dateStr": "2026-12-06",
+      "day": "06",
+      "month": "DEC",
+      "description": "Sun, 6 December 2026 - 12:00 - 15:00",
+      "image": "images/events/DVF-6Dec2026-1.jpeg"
     },
     {
       "title": "Kiddies Painting at Oppi Spektrum at  Oppi Spektrum Coffee Shop in Jeffreys Bay",
