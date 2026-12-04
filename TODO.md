@@ -1,6 +1,6 @@
 # 📋 TODO.md - Task Tracking
 
-**Last Updated:** 2026-06-04
+**Last Updated:** 2026-12-04
 **Current Phase:** Phase 3 — Content Migration & Backend
 
 > **How to use this file:** TODO.md tracks individual tasks with completion status. Check here for what's done and what's next. For the big picture, see [ROADMAP.md](ROADMAP.md). For current progress and project state, see [PROGRESS.md](PROGRESS.md).
@@ -22,10 +22,18 @@
 | P5b | Implement PayFast webhook/sync | 🟡 Medium | ⏳ Pending | Depends on P5a |
 | P6 | Confirm real social media URLs | 🟢 Low | ⏳ Waiting on client | Replace placeholders in footer |
 | P10 | Configure `GOOGLE_SHEET_ID` secret | 🟡 Medium | ⏳ Waiting on client | Activate directory auto-sync workflow |
+| P11 | Activate FormSubmit and configure `FORMSUBMIT_API_KEY` | 🟡 Medium | ⏳ Waiting on client | Confirm `info@kougabusinessforum.com` on first submission, request its API key, and add it as a GitHub Actions secret |
 
 ---
 
 ## ✅ Completed Tasks
+
+### Sprint 9: 2027 Membership Intake (December 2026)
+| ID | Task | Completed | Notes |
+|----|------|-----------|-------|
+| T40 | Update 2027 membership plans | 2026-12-04 | Keep R1,200 renewal; retain new-member proration from February; keep R200 + R100/month |
+| T41 | Route membership and contact forms through FormSubmit | 2026-12-04 | Applications include optional logo file and public logo URL; emails go to info@kougabusinessforum.com |
+| T42 | Add automated membership review PR workflow | 2026-12-04 | Daily FormSubmit API importer creates privacy-conscious proposal files and downloads public logo URLs |
 
 ### Sprint 8: Documentation Refactor (June 2026)
 | ID | Task | Completed | Notes |
@@ -51,11 +59,11 @@
 
 | Metric | Value |
 |--------|-------|
-| Total completed | 39 |
-| Active/pending | 11 |
+| Total completed | 42 |
+| Active/pending | 12 |
 | Waiting on client | 6 |
 | Blocked/failing | 1 (P1a) |
-| Overall | ~92% complete |
+| Overall | ~78% complete |
 
 ---
 

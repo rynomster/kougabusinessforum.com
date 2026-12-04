@@ -24,7 +24,7 @@
   
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Membership 2026 | Join the Kouga Business Forum</title>
+  <title>Membership 2027 | Join the Kouga Business Forum</title>
   <meta name="description" content="Join South Africa's fastest-growing business community. KBF membership offers networking, visibility, and advocacy for businesses in Jeffreys Bay and the Kouga region.">
   <link rel="canonical" href="https://kougabusinessforum.com/membership.html">
   <link rel="icon" href="images/kbf-logo.png" type="image/png">
@@ -32,16 +32,16 @@
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kougabusinessforum.com/membership.html">
-  <meta property="og:title" content="Membership 2026 | Kouga Business Forum">
-  <meta property="og:description" content="Get listed, get connected, and get heard. Join KBF for 2026 and unlock exclusive networking and advocacy benefits.">
+  <meta property="og:title" content="Membership 2027 | Kouga Business Forum">
+  <meta property="og:description" content="Get listed, get connected, and get heard. Join KBF for 2027 and unlock exclusive networking and advocacy benefits.">
   <meta property="og:image" content="https://kougabusinessforum.com/images/jbay-coastal-hero.jpg">
   <meta property="og:site_name" content="Kouga Business Forum">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://kougabusinessforum.com/membership.html">
-  <meta name="twitter:title" content="Membership 2026 | Kouga Business Forum">
-  <meta name="twitter:description" content="Get listed, get connected, and get heard. Join KBF for 2026 and unlock exclusive networking and advocacy benefits.">
+  <meta name="twitter:title" content="Membership 2027 | Kouga Business Forum">
+  <meta name="twitter:description" content="Get listed, get connected, and get heard. Join KBF for 2027 and unlock exclusive networking and advocacy benefits.">
   <meta name="twitter:image" content="https://kougabusinessforum.com/images/jbay-coastal-hero.jpg">
 
   <!-- Structured Data -->
@@ -71,7 +71,7 @@
         "name": "What is the difference between Annual and Monthly membership?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Annual membership is a one-time payment of R1,200 for the calendar year, offering maximum value. Monthly membership requires a registration fee and R100 per month via a PayFast subscription."
+          "text": "Annual renewal is R1,200 for the 2027 calendar year. New members pay R1,200 in January, then a prorated amount from February onward. Monthly membership requires a R200 registration fee and R100 per month via a PayFast subscription."
         }
       },
       {
@@ -125,7 +125,7 @@
 
 
   <section class="page-hero">
-    <h1>Membership 2026</h1>
+    <h1>Membership 2027</h1>
     <p>Join South Africa's fastest growing business community</p>
   </section>
 
@@ -233,12 +233,17 @@
   <section class="section" id="pricing" style="background: white; border-bottom: 1px solid var(--border-color);">
     <div class="container">
       <div class="section-header">
-        <h2>Step 1: Your Registration Details</h2>
-        <p>Please provide your business and contact information before proceeding to payment.</p>
+        <h2>Step 1: Apply for 2027 Membership</h2>
+        <p>Send your business and contact details to KBF, then choose your payment plan below.</p>
       </div>
 
       <div class="form-container" style="max-width: 800px; margin: 0 auto;">
-        <form id="membership-details-form">
+        <form id="membership-details-form" action="https://formsubmit.co/info@kougabusinessforum.com" method="POST" enctype="multipart/form-data" target="_blank">
+          <input type="hidden" name="_subject" value="KBF 2027 Membership Application">
+          <input type="hidden" name="_next" value="https://kougabusinessforum.com/membership-application-received.html">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="form_type" value="membership_2027">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
           <div class="form-group">
             <label for="reg-business-name">Business Name *</label>
             <input type="text" id="reg-business-name" name="business_name" required aria-required="true" placeholder="Enter your business name" autocomplete="organization">
@@ -266,18 +271,81 @@
             </div>
           </div>
 
+          <div class="form-group">
+            <label for="reg-category">Business Category *</label>
+            <select id="reg-category" name="category" required aria-required="true">
+              <option value="">Select a category</option>
+              <option value="professional">Professional services</option>
+              <option value="services">Services</option>
+              <option value="retail">Retail</option>
+              <option value="hospitality">Hospitality</option>
+              <option value="construction">Construction</option>
+              <option value="manufacturing">Manufacturing</option>
+              <option value="agriculture">Agriculture</option>
+              <option value="education">Education</option>
+              <option value="healthcare">Healthcare</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="reg-location">Town / Area *</label>
+              <select id="reg-location" name="location" required aria-required="true">
+                <option value="">Select your area</option>
+                <option value="Jeffreys Bay">Jeffreys Bay</option>
+                <option value="Humansdorp">Humansdorp</option>
+                <option value="St. Francis Bay">St. Francis Bay</option>
+                <option value="Hankey">Hankey</option>
+                <option value="Patensie">Patensie</option>
+                <option value="Loerie">Loerie</option>
+                <option value="Thornhill">Thornhill</option>
+                <option value="Kouga-wide">Kouga-wide / Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="reg-website">Business Website</label>
+              <input type="url" id="reg-website" name="website" placeholder="https://example.co.za" autocomplete="url">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="reg-description">Short Business Description</label>
+            <textarea id="reg-description" name="description" rows="3" maxlength="500" placeholder="Tell Kouga customers what your business offers"></textarea>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="reg-logo-file">Upload a Logo (optional)</label>
+              <input type="file" id="reg-logo-file" name="logo_file" accept="image/png,image/jpeg,image/webp">
+              <small>PNG, JPG or WebP, up to 5 MB. The logo will be emailed to KBF for review.</small>
+            </div>
+            <div class="form-group">
+              <label for="reg-logo-url">Or provide a public Logo URL (optional)</label>
+              <input type="url" id="reg-logo-url" name="logo_url" placeholder="https://example.co.za/logo.png">
+              <small>A public PNG, JPG or WebP URL lets our import workflow include the logo in a review pull request.</small>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label style="display:flex; align-items:flex-start; gap:0.6rem; font-weight:500;">
+              <input type="checkbox" name="directory_consent" value="yes" required style="width:auto; margin-top:0.2rem;">
+              I authorize KBF to propose my business name, category, area, website, description and logo for the public directory after my membership and details are reviewed.
+            </label>
+          </div>
+
           <div style="text-align: center; margin-top: 2rem;">
-            <button type="button" id="btn-proceed-to-plans" class="btn btn-primary" style="margin-bottom: 1rem; width: 100%; max-width: 300px;">
-              Next: Select Your Plan
-              <i data-lucide="arrow-right" style="width: 18px; height: 18px; margin-left: 8px;"></i>
+            <button type="submit" class="btn btn-primary" style="margin-bottom: 1rem; width: 100%; max-width: 300px;">
+              Send Membership Application
+              <i data-lucide="send" style="width: 18px; height: 18px; margin-left: 8px;"></i>
             </button>
             <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.5rem;">
               <i data-lucide="info" width="16" height="16" style="vertical-align: middle; margin-right: 4px;"></i>
-              Step 1: Fill in your details. Step 2: Choose your plan below.
+              Submit your application first. It opens a confirmation in a new tab; return here to choose your payment plan.
             </p>
             <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem; max-width: 500px; margin-left: auto; margin-right: auto; line-height: 1.5;">
               <i data-lucide="shield" width="14" height="14" style="vertical-align: middle; margin-right: 4px; color: var(--accent-teal);"></i>
-              <strong>POPIA Data Protection Notice:</strong> Your personal and business information is securely processed and will only be used for official KBF directory listing and communications. We do not share your data with third parties.
+              <strong>POPIA Data Protection Notice:</strong> Your information is sent to KBF for membership administration and directory review. Uploaded logo files are emailed to KBF; public logo URLs may be downloaded into a review pull request. Your application is not published automatically.
             </p>
           </div>
         </form>
@@ -289,7 +357,7 @@
     <div class="container">
       <div class="section-header">
         <h2>Step 2: Choose Your Plan</h2>
-        <p>Select the membership tier that best fits your business needs.</p>
+        <p>After sending your application, choose the membership plan that fits your business.</p>
       </div>
       <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
         
@@ -305,7 +373,7 @@
           <ul style="list-style: none; text-align: left; padding: 0 1rem;">
             <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color); color: var(--accent-teal); font-weight: 700;">✓ Save R200 vs Monthly</li>
             <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color); color: var(--accent-teal); font-weight: 700;">✓ No registration fee</li>
-            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);">✓ Valid for 2026 calendar year</li>
+            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);">✓ Valid for 2027 calendar year</li>
             <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);">✓ Full membership benefits</li>
             <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);">✓ Business directory listing</li>
             <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);">✓ Networking events access</li>
@@ -314,7 +382,7 @@
           
           <div style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border-color);">
             <p style="font-size: 0.9rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--text-dark);">Existing Member Renewal</p>
-            <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1rem;">Full annual fee for 2026</p>
+            <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1rem;">Renewal fee remains R1,200 for the full 2027 year.</p>
             <!-- PayFast Annual Form (Existing) -->
             <form name="PayFastAnnualForm" action="https://payment.payfast.io/eng/process" method="post">
               <input type="hidden" name="cmd" value="_paynow">
@@ -322,8 +390,8 @@
               <input type="hidden" name="return_url" value="https://kougabusinessforum.com/thank-you.html">
               <input type="hidden" name="cancel_url" value="https://kougabusinessforum.com/membership.html">
               <input type="hidden" name="amount" value="1200">
-              <input type="hidden" name="item_name" value="KBF - Annual Membership 2026 (Renewal)">
-              <input type="hidden" name="item_description" value="Valid for the 2026 membership year.">
+              <input type="hidden" name="item_name" value="KBF - Annual Membership 2027">
+              <input type="hidden" name="item_description" value="Valid for the 2027 membership year.">
               <!-- Customer Details (populated by JS) -->
               <input type="hidden" name="name_first" value="">
               <input type="hidden" name="name_last" value="">
@@ -338,33 +406,33 @@
 
           <div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border-color);">
             <p style="font-size: 0.9rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--text-dark);">New Member Registration</p>
-            <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.5rem;" id="prorata-info">Prorated for remaining months in 2026</p>
+            <p id="prorata-info" style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.5rem;">Full fee for January 2027</p>
             <div id="prorata-display" style="font-size: 1.5rem; font-weight: 800; color: var(--accent-teal); margin-bottom: 1rem;">
               <span id="prorated-price-display">R1,200</span>
             </div>
-            <!-- PayFast New Member Form -->
             <form name="PayFastNewMemberForm" action="https://payment.payfast.io/eng/process" method="post">
               <input type="hidden" name="cmd" value="_paynow">
               <input type="hidden" name="receiver" pattern="[0-9]" value="20345535">
               <input type="hidden" name="return_url" value="https://kougabusinessforum.com/thank-you.html">
               <input type="hidden" name="cancel_url" value="https://kougabusinessforum.com/membership.html">
               <input type="hidden" name="amount" id="new-member-amount" value="1200">
-              <input type="hidden" name="item_name" id="new-member-item-name" value="KBF - Annual Membership 2026 (New Member)">
-              <input type="hidden" name="item_description" id="new-member-item-description" value="Valid for the 2026 membership year (Prorated).">
-              <!-- Customer Details (populated by JS) -->
+              <input type="hidden" name="item_name" id="new-member-item-name" value="KBF - Annual Membership 2027 (New Member)">
+              <input type="hidden" name="item_description" id="new-member-item-description" value="New member access for the 2027 calendar year.">
               <input type="hidden" name="name_first" value="">
               <input type="hidden" name="name_last" value="">
               <input type="hidden" name="email_address" value="">
               <input type="hidden" name="cell_number" value="">
               <input type="hidden" name="custom_str1" value="">
               <button type="submit" style="background: none; border: none; padding: 0; cursor: pointer;">
-                <img src="https://my.payfast.io/images/buttons/PayNow/Primary-Large-PayNow.png" alt="Join KBF" title="Join KBF (Prorated)" style="width: 100%; max-width: 160px;">
+                <img src="https://my.payfast.io/images/buttons/PayNow/Primary-Large-PayNow.png" alt="Join KBF" title="Join KBF - prorated annual fee" style="width: 100%; max-width: 160px;">
               </button>
             </form>
             <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem; font-style: italic;">
-              *New members only pay for the months remaining in the year (including current month if before the 20th).
+              New members pay R1,200 in January. From February, the fee is prorated at R100 for each remaining membership month; the current month is included before the 20th.
             </p>
           </div>
+
+
         </div>
 
         <!-- Monthly Membership -->
@@ -378,7 +446,7 @@
           </div>
           <ul style="list-style: none; text-align: left; padding: 0 1rem;">
             <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);">✓ Subscription via PayFast</li>
-            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);">✓ Valid for 2026 calendar year</li>
+            <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);">✓ Valid for 2027 calendar year</li>
             <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);">✓ Cancel anytime</li>
             <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);">✓ Full membership benefits</li>
             <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);">✓ Business directory listing</li>
@@ -392,8 +460,8 @@
             <input type="hidden" name="return_url" value="https://kougabusinessforum.com/thank-you.html">
             <input type="hidden" name="cancel_url" value="https://kougabusinessforum.com/membership.html">
             <input type="hidden" name="amount" value="200">
-            <input type="hidden" name="item_name" value="KBF - Monthly Membership 2026">
-            <input type="hidden" name="item_description" value="Valid for the 2026 membership year.">
+            <input type="hidden" name="item_name" value="KBF - Monthly Membership 2027">
+            <input type="hidden" name="item_description" value="R200 initial registration plus R100 per month for 2027 membership; subscription continues until cancelled.">
             <!-- Customer Details (populated by JS) -->
             <input type="hidden" name="name_first" value="">
             <input type="hidden" name="name_last" value="">
@@ -405,7 +473,7 @@
             <input type="hidden" name="cycles" value="0">
             <input type="hidden" name="frequency" value="3">
             <button type="submit" style="background: none; border: none; padding: 0; cursor: pointer;">
-              <img src="https://my.payfast.io/images/buttons/Subscribe/Primary-Large-Subscribe.png" alt="Subscribe" title="Start Monthly Membership - 2026" style="width: 100%; max-width: 200px;">
+              <img src="https://my.payfast.io/images/buttons/Subscribe/Primary-Large-Subscribe.png" alt="Subscribe" title="Start Monthly Membership - 2027" style="width: 100%; max-width: 200px;">
             </button>
           </form>
         </div>
@@ -497,7 +565,7 @@
 
         <div class="faq-item">
           <h3 class="faq-question">What is the difference between Annual and Monthly membership?</h3>
-          <p style="color: var(--text-muted);">Annual membership is a one-time payment of R1,200 for the calendar year, offering maximum value. Monthly membership requires a registration fee and R100 per month via a PayFast subscription.</p>
+          <p style="color: var(--text-muted);">Renewal is R1,200 for the full 2027 year. New members pay R1,200 in January, then a prorated amount from February onward. Monthly membership requires a R200 registration fee and R100 per month via a PayFast subscription.</p>
         </div>
 
         <div class="faq-item">
@@ -595,7 +663,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2026 Kouga Business Forum. All rights reserved.</p>
+      <p>&copy; 2027 Kouga Business Forum. All rights reserved.</p>
     </div>
   </div>
   <script src="https://unpkg.com/lucide@0.410.0"></script>

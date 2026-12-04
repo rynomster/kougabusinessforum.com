@@ -278,6 +278,9 @@ function initializeForms() {
 
       // Collect form data
       const formData = {
+        _subject: 'KBF Website Contact Enquiry',
+        _template: 'table',
+        _honey: '',
         name: contactForm.querySelector('#name')?.value.trim() || '',
         email: contactForm.querySelector('#email')?.value.trim() || '',
         phone: contactForm.querySelector('#phone')?.value.trim() || '',
@@ -293,17 +296,18 @@ function initializeForms() {
       }
 
       try {
-        const response = await fetch('/api/contact', {
+        const response = await fetch('https://formsubmit.co/ajax/info@kougabusinessforum.com', {
           method: 'POST',
           headers: {
-            'Content-Type': 'application/json'
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
           },
           body: JSON.stringify(formData)
         });
 
         const result = await response.json().catch(() => null);
 
-        if (response.ok && result && result.success) {
+        if (response.ok && result && (result.success === 'true' || result.success === true)) {
           // Fire GA4 generate_lead conversion event ONLY after successful server confirmation
           const submissionId = result.submissionId || `contact_${Date.now()}`;
           const storageKey = `kbf_lead_tracked_${submissionId}`;
@@ -550,53 +554,40 @@ if (typeof console !== 'undefined') {
 }
 
 /**
- * Membership Prorata Logic
- * Calculates the remaining months in the year and updates the membership price.
- * Formula: R100 per month remaining (including current month if before the 20th).
+ * New-member annual fee for the 2027 membership year.
+ * Renewals remain a fixed R1,200; new members are prorated at R100 per remaining month from February.
  */
 function initializeMembershipProrata() {
   const priceDisplay = document.getElementById('prorated-price-display');
   const amountInput = document.getElementById('new-member-amount');
   const itemNameInput = document.getElementById('new-member-item-name');
   const itemDescInput = document.getElementById('new-member-item-description');
-  const prorataInfo = document.getElementById('prorata-info');
-
+  const info = document.getElementById('prorata-info');
   if (!priceDisplay || !amountInput) return;
 
   const now = new Date();
-  const currentMonth = now.getMonth(); // 0-11
-  const currentDay = now.getDate();
-
-  // If we are not in 2026, this logic might need adjustment,
-  // but the site is specifically for "Membership 2026".
-  // For the purpose of this task, we assume we are calculating for 2026.
-
-  let monthsRemaining = 12 - currentMonth;
-  if (currentDay >= 20) {
-    monthsRemaining -= 1;
-  }
-
-  // Ensure at least 1 month is charged if it's late in the year
-  if (monthsRemaining <= 0) {
+  let monthsRemaining = 12;
+  if (now.getFullYear() === 2027 && now.getMonth() > 0) {
+    monthsRemaining = 12 - now.getMonth();
+    if (now.getDate() >= 20) monthsRemaining -= 1;
+    monthsRemaining = Math.max(1, monthsRemaining);
+  } else if (now.getFullYear() > 2027) {
     monthsRemaining = 1;
   }
 
-  const proratedAmount = monthsRemaining * 100;
-
-  // Update DOM
-  priceDisplay.textContent = `R${proratedAmount.toLocaleString()}`;
-  amountInput.value = proratedAmount;
-
-  if (prorataInfo) {
-    prorataInfo.textContent = `Prorated for ${monthsRemaining} month${monthsRemaining > 1 ? 's' : ''} remaining in 2026`;
-  }
-
+  const amount = monthsRemaining * 100;
+  priceDisplay.textContent = `R${amount.toLocaleString('en-ZA')}`;
+  amountInput.value = String(amount);
   if (itemNameInput) {
-    itemNameInput.value = `KBF - Annual Membership 2026 (New Member - ${monthsRemaining} Months)`;
+    itemNameInput.value = `KBF - Annual Membership 2027 (New Member - ${monthsRemaining} Month${monthsRemaining === 1 ? '' : 's'})`;
   }
-
   if (itemDescInput) {
-    itemDescInput.value = `Access for the remainder of the 2026 calendar year (${monthsRemaining} month${monthsRemaining > 1 ? 's' : ''}).`;
+    itemDescInput.value = `New member access for the remaining ${monthsRemaining} month${monthsRemaining === 1 ? '' : 's'} of the 2027 membership year.`;
+  }
+  if (info) {
+    info.textContent = now.getFullYear() <= 2027 && now.getMonth() === 0
+      ? 'Full fee for January 2027'
+      : `Prorated for ${monthsRemaining} remaining month${monthsRemaining === 1 ? '' : 's'} in 2027`;
   }
 }
 
@@ -614,27 +605,15 @@ function initializeMembershipForm() {
 
   if (!detailsForm) return;
 
-  // Handle "Proceed to Plans" button
-  const proceedBtn = document.getElementById('btn-proceed-to-plans');
-  if (proceedBtn) {
-    proceedBtn.addEventListener('click', function() {
-      if (detailsForm.checkValidity()) {
-        const targetElement = document.getElementById('membership-plans');
-        if (targetElement) {
-          const headerOffset = 100;
-          const elementPosition = targetElement.getBoundingClientRect().top;
-          const offsetPosition = elementPosition + window.scrollY - headerOffset;
-
-          window.scrollTo({
-            top: offsetPosition,
-            behavior: 'smooth'
-          });
-        }
-      } else {
-        detailsForm.reportValidity();
-      }
-    });
-  }
+  const logoInput = detailsForm.querySelector('#reg-logo-file');
+  detailsForm.addEventListener('submit', function(event) {
+    const logo = logoInput?.files?.[0];
+    if (logo && logo.size > 5 * 1024 * 1024) {
+      event.preventDefault();
+      alert('Please choose a logo file smaller than 5 MB.');
+      logoInput.focus();
+    }
+  });
 
   payfastForms.forEach(form => {
     if (!form) return;

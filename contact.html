@@ -141,7 +141,11 @@
           </div>
 
           <div class="form-container" id="contact-form">
-            <form action="/api/contact" method="post" id="contactForm">
+            <form action="https://formsubmit.co/info@kougabusinessforum.com" method="post" id="contactForm">
+              <input type="hidden" name="_subject" value="KBF Website Contact Enquiry">
+              <input type="hidden" name="_next" value="https://kougabusinessforum.com/contact-message-received.html">
+              <input type="hidden" name="_template" value="table">
+              <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
               <div class="form-row">
                 <div class="form-group">
                   <label for="name">Full Name *</label>
