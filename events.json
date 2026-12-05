@@ -1,74 +1,8 @@
 {
-  "lastUpdated": "2026-12-04T20:37:52.005Z",
+  "lastUpdated": "2026-12-05T07:11:33.558Z",
   "source": "https://kougabusinessforum.com/rss",
-  "count": 324,
+  "count": 319,
   "events": [
-    {
-      "title": "2026 Local Government Elections at  Kouga in Kouga",
-      "link": "https://9ty9.co.za/events/2026-local-government-elections/",
-      "guid": "https://9ty9.co.za/events/2026-local-government-elections/",
-      "pubDate": "Wed, 04 Nov 2026 05:00:00 +0000",
-      "dateStr": "2026-11-04",
-      "day": "04",
-      "month": "NOV",
-      "description": "Wed, 4 November 2026 - 07:00 - 21:00",
-      "image": "images/events/Election-2026.jpg"
-    },
-    {
-      "title": "Friends of the Library Bookstore at  Newton Community Hall in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/friends-of-the-library-bookstore-2026-02-04-2026-02-06-2026-02-11-2026-02-13-2026-02-18-2026-02-20-2026-02-25-2026-02-27-2026-03-04-2026-03-06-2026-03-11-2026-03-13-2026-03-18-2026-03-20-30-2026-11-04/",
-      "guid": "https://9ty9.co.za/events/friends-of-the-library-bookstore-2026-02-04-2026-02-06-2026-02-11-2026-02-13-2026-02-18-2026-02-20-2026-02-25-2026-02-27-2026-03-04-2026-03-06-2026-03-11-2026-03-13-2026-03-18-2026-03-20-30-2026-11-04/",
-      "pubDate": "Wed, 04 Nov 2026 07:00:00 +0000",
-      "dateStr": "2026-11-04",
-      "day": "04",
-      "month": "NOV",
-      "description": "Wed, 4 November 2026 - 09:00 - 12:00",
-      "image": "images/events/Friends-of-the-Library.jpg"
-    },
-    {
-      "title": "Live Music with Lizelle at Savoy Pub and Grill at  Savoy Hotel Pub &amp; Grill Jeffrey’s Bay in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/live-music-with-lizelle-at-savoy-pub-and-grill/",
-      "guid": "https://9ty9.co.za/events/live-music-with-lizelle-at-savoy-pub-and-grill/",
-      "pubDate": "Wed, 04 Nov 2026 16:00:00 +0000",
-      "dateStr": "2026-11-04",
-      "day": "04",
-      "month": "NOV",
-      "description": "Wed, 4 November 2026 - 18:00 - 20:00",
-      "image": "images/events/Savoy-4Nov2026.jfif"
-    },
-    {
-      "title": "Die Kospot Wednesday Special - Mayonnaise Hoender, Beesvleispastei and Gebakte Lamtjops at  Die Kospot in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/die-kospot-wednesday-special-mayonnaise-hoender-beesvleispastei-and-gebakte-lamtjops/",
-      "guid": "https://9ty9.co.za/events/die-kospot-wednesday-special-mayonnaise-hoender-beesvleispastei-and-gebakte-lamtjops/",
-      "pubDate": "Wed, 04 Nov 2026 09:00:00 +0000",
-      "dateStr": "2026-11-04",
-      "day": "04",
-      "month": "NOV",
-      "description": "Wed, 4 November 2026 - 11:00 - 13:00",
-      "image": "images/events/Kospot-4Nov2026.jfif"
-    },
-    {
-      "title": "Quintes Live at The Grand Prix Sports Bar at  Grand Prix  Sports Bar in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/quintes-live-at-the-grand-prix-sports-bar/",
-      "guid": "https://9ty9.co.za/events/quintes-live-at-the-grand-prix-sports-bar/",
-      "pubDate": "Wed, 04 Nov 2026 16:00:00 +0000",
-      "dateStr": "2026-11-04",
-      "day": "04",
-      "month": "NOV",
-      "description": "Wed, 4 November 2026 - 18:00 - 21:00",
-      "image": "images/events/Grandprix-4Nov2026.jfif"
-    },
-    {
-      "title": "Gabriel Quinn Live at Fergo&#039;s Rhythm Bar at  Fergo’s Rhythm Bar in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/gabriel-quinn-live-at-fergos-rhythm-bar/",
-      "guid": "https://9ty9.co.za/events/gabriel-quinn-live-at-fergos-rhythm-bar/",
-      "pubDate": "Wed, 04 Nov 2026 17:30:00 +0000",
-      "dateStr": "2026-11-04",
-      "day": "04",
-      "month": "NOV",
-      "description": "Wed, 4 November 2026 - 19:30 - 21:30",
-      "image": "images/events/Fergos-4Nov2026.jfif"
-    },
     {
       "title": "esc — Launch of Escape Wines&#039; New Pinot Noir at  St. Francis Links Clubhouse in St. Francis Bay",
       "link": "https://9ty9.co.za/events/esc-launch-of-escape-wines-new-pinot-noir/",
@@ -3489,6 +3423,17 @@
       "month": "DEC",
       "description": "Mon, 7 December 2026 - 10:00 - 11:30",
       "image": "images/events/Oppi-28Dec2026.jpg"
+    },
+    {
+      "title": "Loerie Library: Storytelling and Reading at  Loerie Library in Loerie",
+      "link": "https://9ty9.co.za/events/loerie-library-storytelling-and-reading/",
+      "guid": "https://9ty9.co.za/events/loerie-library-storytelling-and-reading/",
+      "pubDate": "Mon, 07 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-07",
+      "day": "07",
+      "month": "DEC",
+      "description": "Mon, 7 December 2026 - 10:00 - 12:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
     },
     {
       "title": "Paint Your Own Tote Bag at Oppi Spektrum at  Oppi Spektrum Coffee Shop in Jeffreys Bay",
