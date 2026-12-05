@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-05T07:11:33.558Z",
+  "lastUpdated": "2026-12-05T20:15:11.103Z",
   "source": "https://kougabusinessforum.com/rss",
-  "count": 319,
+  "count": 330,
   "events": [
     {
       "title": "esc — Launch of Escape Wines&#039; New Pinot Noir at  St. Francis Links Clubhouse in St. Francis Bay",
@@ -3436,6 +3436,28 @@
       "image": "images/events/Library-15Jan2026.jpeg"
     },
     {
+      "title": "Mbuyiseli Nkosinkulu Library: Puzzles, Drawing and Colouring at  Mbuyiseli Nkosinkulu Library in Patensie",
+      "link": "https://9ty9.co.za/events/mbuyiseli-nkosinkulu-library-puzzles-drawing-and-colouring/",
+      "guid": "https://9ty9.co.za/events/mbuyiseli-nkosinkulu-library-puzzles-drawing-and-colouring/",
+      "pubDate": "Mon, 07 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-07",
+      "day": "07",
+      "month": "DEC",
+      "description": "Mon, 7 December 2026 - 10:00 - 12:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Patensie Library: Let&#039;s Talk (Teens and Youth) at  Patensie Library in Patensie",
+      "link": "https://9ty9.co.za/events/patensie-library-lets-talk-teens-and-youth/",
+      "guid": "https://9ty9.co.za/events/patensie-library-lets-talk-teens-and-youth/",
+      "pubDate": "Mon, 07 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-07",
+      "day": "07",
+      "month": "DEC",
+      "description": "Mon, 7 December 2026 - 10:00 - 12:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
       "title": "Paint Your Own Tote Bag at Oppi Spektrum at  Oppi Spektrum Coffee Shop in Jeffreys Bay",
       "link": "https://9ty9.co.za/events/paint-your-own-tote-bag-at-oppi-spektrum/",
       "guid": "https://9ty9.co.za/events/paint-your-own-tote-bag-at-oppi-spektrum/",
@@ -3478,6 +3500,105 @@
       "month": "DEC",
       "description": "Tue, 8 December 2026 - 18:00 - 20:00",
       "image": "images/events/St-Francis-Links-8Dec2026.jfif"
+    },
+    {
+      "title": "7nde Laan Library: Colouring In and Drawing at  7nde Laan Library in Humansdorp",
+      "link": "https://9ty9.co.za/events/7nde-laan-library-colouring-in-and-drawing/",
+      "guid": "https://9ty9.co.za/events/7nde-laan-library-colouring-in-and-drawing/",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-08",
+      "day": "08",
+      "month": "DEC",
+      "description": "Tue, 8 December 2026 - 10:00 - 12:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Jeffreys Bay Library: Storytelling at  Jeffreys Bay Library in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/jeffreys-bay-library-storytelling/",
+      "guid": "https://9ty9.co.za/events/jeffreys-bay-library-storytelling/",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-08",
+      "day": "08",
+      "month": "DEC",
+      "description": "Tue, 8 December 2026 - 10:00 - 12:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "N B Mathodlana Library (Weston): Storytelling at  N B Mathodlana Library (Weston) in Weston",
+      "link": "https://9ty9.co.za/events/n-b-mathodlana-library-weston-storytelling/",
+      "guid": "https://9ty9.co.za/events/n-b-mathodlana-library-weston-storytelling/",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-08",
+      "day": "08",
+      "month": "DEC",
+      "description": "Tue, 8 December 2026 - 10:00 - 12:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Tokyo Sexwale Library: Knock Down the Tower Game at  Tokyo Sexwale Library in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/tokyo-sexwale-library-knock-down-the-tower-game/",
+      "guid": "https://9ty9.co.za/events/tokyo-sexwale-library-knock-down-the-tower-game/",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-08",
+      "day": "08",
+      "month": "DEC",
+      "description": "Tue, 8 December 2026 - 10:00 - 12:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Hankey South Library: Art and Craft Fun at  Hankey South Library in Hankey",
+      "link": "https://9ty9.co.za/events/hankey-south-library-art-and-craft-fun/",
+      "guid": "https://9ty9.co.za/events/hankey-south-library-art-and-craft-fun/",
+      "pubDate": "Tue, 08 Dec 2026 09:00:00 +0000",
+      "dateStr": "2026-12-08",
+      "day": "08",
+      "month": "DEC",
+      "description": "Tue, 8 December 2026 - 11:00 - 13:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Ukhanyiso Library: Puzzles at  Ukhanyiso Library in Humansdorp",
+      "link": "https://9ty9.co.za/events/ukhanyiso-library-puzzles/",
+      "guid": "https://9ty9.co.za/events/ukhanyiso-library-puzzles/",
+      "pubDate": "Tue, 08 Dec 2026 09:00:00 +0000",
+      "dateStr": "2026-12-08",
+      "day": "08",
+      "month": "DEC",
+      "description": "Tue, 8 December 2026 - 11:00 - 13:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Humansdorp Library: Christmas Tree Decorations and Painting at  Humansdorp Library in Humansdorp",
+      "link": "https://9ty9.co.za/events/humansdorp-library-christmas-tree-decorations-and-painting/",
+      "guid": "https://9ty9.co.za/events/humansdorp-library-christmas-tree-decorations-and-painting/",
+      "pubDate": "Tue, 08 Dec 2026 09:30:00 +0000",
+      "dateStr": "2026-12-08",
+      "day": "08",
+      "month": "DEC",
+      "description": "Tue, 8 December 2026 - 11:30 - 13:30",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Sea Vista Library: Outdoor Games at  Sea Vista Library in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/sea-vista-library-outdoor-games/",
+      "guid": "https://9ty9.co.za/events/sea-vista-library-outdoor-games/",
+      "pubDate": "Tue, 08 Dec 2026 10:00:00 +0000",
+      "dateStr": "2026-12-08",
+      "day": "08",
+      "month": "DEC",
+      "description": "Tue, 8 December 2026 - 12:00 - 14:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Tuesday Pizza Night - Irish Pub and Grill at  Irish Pub and Grill in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/pizza-night-irish-pub-and-grill/",
+      "guid": "https://9ty9.co.za/events/pizza-night-irish-pub-and-grill/",
+      "pubDate": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "dateStr": "2026-12-08",
+      "day": "08",
+      "month": "DEC",
+      "description": "Tue, 8 December 2026 - 19:00 - 21:00",
+      "image": "images/events/Irish-Pub-Tue-Thurs-Specials.jfif"
     },
     {
       "title": "Friends of the Library Bookstore at  Newton Community Hall in Jeffreys Bay",
