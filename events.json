@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-06T06:59:07.598Z",
+  "lastUpdated": "2026-12-06T20:15:32.039Z",
   "source": "https://kougabusinessforum.com/rss",
-  "count": 328,
+  "count": 333,
   "events": [
     {
       "title": "Friends of the Library Bookstore at  Newton Community Hall in Jeffreys Bay",
@@ -3610,6 +3610,61 @@
       "month": "DEC",
       "description": "Wed, 9 December 2026 - 19:30 - 21:30",
       "image": "images/events/6f4ac688a2c041bca0ffd98b52f24ae1.jpeg"
+    },
+    {
+      "title": "Mbuyiseli Nkosinkulu Library: Skipping Rope and Christmas Decorations at  Mbuyiseli Nkosinkulu Library in Patensie",
+      "link": "https://9ty9.co.za/events/mbuyiseli-nkosinkulu-library-skipping-rope-and-christmas-decorations/",
+      "guid": "https://9ty9.co.za/events/mbuyiseli-nkosinkulu-library-skipping-rope-and-christmas-decorations/",
+      "pubDate": "Wed, 09 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-09",
+      "day": "09",
+      "month": "DEC",
+      "description": "Wed, 9 December 2026 - 10:00 - 12:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Tokyo Sexwale Library: Race Backwards (Outdoors) at  Tokyo Sexwale Library in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/tokyo-sexwale-library-race-backwards-outdoors/",
+      "guid": "https://9ty9.co.za/events/tokyo-sexwale-library-race-backwards-outdoors/",
+      "pubDate": "Wed, 09 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-09",
+      "day": "09",
+      "month": "DEC",
+      "description": "Wed, 9 December 2026 - 10:00 - 12:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Year End Festive Bingo Night at Marina Martinique at  Arthur Fennell Hall in Aston Bay",
+      "link": "https://9ty9.co.za/events/year-end-festive-bingo-night-at-marina-martinique/",
+      "guid": "https://9ty9.co.za/events/year-end-festive-bingo-night-at-marina-martinique/",
+      "pubDate": "Wed, 09 Dec 2026 16:00:00 +0000",
+      "dateStr": "2026-12-09",
+      "day": "09",
+      "month": "DEC",
+      "description": "Wed, 9 December 2026 - 18:00 - 20:00",
+      "image": "images/events/Marina-9Dec2026.jpeg"
+    },
+    {
+      "title": "Quizmaster Pub Quiz at Ferreiras Post at  Ferreira Post Distilleries in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/quizmaster-pub-quiz-at-ferreiras-post/",
+      "guid": "https://9ty9.co.za/events/quizmaster-pub-quiz-at-ferreiras-post/",
+      "pubDate": "Wed, 09 Dec 2026 16:30:00 +0000",
+      "dateStr": "2026-12-09",
+      "day": "09",
+      "month": "DEC",
+      "description": "Wed, 9 December 2026 - 18:30 - 20:30",
+      "image": "images/events/Ferreira-Post-9Dec2026.jpeg"
+    },
+    {
+      "title": "Kruisfontein Library: Colouring In at  Kruisfontein Library in Humansdorp",
+      "link": "https://9ty9.co.za/events/kruisfontein-library-colouring-in/",
+      "guid": "https://9ty9.co.za/events/kruisfontein-library-colouring-in/",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-10",
+      "day": "10",
+      "month": "DEC",
+      "description": "Thu, 10 December 2026 - 10:00 - 12:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
     }
   ]
 }
