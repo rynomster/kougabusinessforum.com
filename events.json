@@ -1,85 +1,8 @@
 {
-  "lastUpdated": "2026-12-06T20:15:32.039Z",
+  "lastUpdated": "2026-12-07T07:34:40.808Z",
   "source": "https://kougabusinessforum.com/rss",
-  "count": 333,
+  "count": 327,
   "events": [
-    {
-      "title": "Friends of the Library Bookstore at  Newton Community Hall in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/friends-of-the-library-bookstore-2026-02-04-2026-02-06-2026-02-11-2026-02-13-2026-02-18-2026-02-20-2026-02-25-2026-02-27-2026-03-04-2026-03-06-2026-03-11-2026-03-13-2026-03-18-2026-03-20-04-2026-11-06/",
-      "guid": "https://9ty9.co.za/events/friends-of-the-library-bookstore-2026-02-04-2026-02-06-2026-02-11-2026-02-13-2026-02-18-2026-02-20-2026-02-25-2026-02-27-2026-03-04-2026-03-06-2026-03-11-2026-03-13-2026-03-18-2026-03-20-04-2026-11-06/",
-      "pubDate": "Fri, 06 Nov 2026 07:00:00 +0000",
-      "dateStr": "2026-11-06",
-      "day": "06",
-      "month": "NOV",
-      "description": "Fri, 6 November 2026 - 09:00 - 12:00",
-      "image": "images/events/Friends-of-the-Library.jpg"
-    },
-    {
-      "title": "Friday Sunset Session with DJ Rip Torn at  PiliPili in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/friday-sunset-session-with-dj-rip-torn/",
-      "guid": "https://9ty9.co.za/events/friday-sunset-session-with-dj-rip-torn/",
-      "pubDate": "Fri, 06 Nov 2026 15:00:00 +0000",
-      "dateStr": "2026-11-06",
-      "day": "06",
-      "month": "NOV",
-      "description": "Fri, 6 November 2026 - 17:00 - 20:00",
-      "image": "images/events/PiliPili-27Nov2026.jfif"
-    },
-    {
-      "title": "What&#039;s Good In The Hood at  What&#039;s Good In The Hood in Gqeberha",
-      "link": "https://9ty9.co.za/events/whats-good-in-the-hood-2026-02-06-2026-02-27-2026-03-06-2026-03-27-2026-04-03-2026-04-24-2026-05-01-2026-05-29-2026-06-05-2026-06-26-2026-07-03-2026-07-31-2026-08-07-2026-08-28-2026-09-0-30-2026-11-06/",
-      "guid": "https://9ty9.co.za/events/whats-good-in-the-hood-2026-02-06-2026-02-27-2026-03-06-2026-03-27-2026-04-03-2026-04-24-2026-05-01-2026-05-29-2026-06-05-2026-06-26-2026-07-03-2026-07-31-2026-08-07-2026-08-28-2026-09-0-30-2026-11-06/",
-      "pubDate": "Fri, 06 Nov 2026 15:00:00 +0000",
-      "dateStr": "2026-11-06",
-      "day": "06",
-      "month": "NOV",
-      "description": "Fri, 6 November 2026 - 17:00 - 21:00",
-      "image": "images/events/Whats-Good-In-The-Hood-31Dec2026.jpg"
-    },
-    {
-      "title": "Stuck In Dubai - Dalin Oliver at  Centrestage in Gqeberha",
-      "link": "https://9ty9.co.za/events/stuck-in-dubai-dalin-oliver/",
-      "guid": "https://9ty9.co.za/events/stuck-in-dubai-dalin-oliver/",
-      "pubDate": "Fri, 06 Nov 2026 17:30:00 +0000",
-      "dateStr": "2026-11-06",
-      "day": "06",
-      "month": "NOV",
-      "description": "Fri, 6 November 2026 - 19:30 - 22:00",
-      "image": "images/events/0940240_0.jpg"
-    },
-    {
-      "title": "Quayside Pub Friday Happy Hour at  Quayside Pub in St. Francis Bay",
-      "link": "https://9ty9.co.za/events/quayside-pub-friday-happy-hour/",
-      "guid": "https://9ty9.co.za/events/quayside-pub-friday-happy-hour/",
-      "pubDate": "Fri, 06 Nov 2026 16:30:00 +0000",
-      "dateStr": "2026-11-06",
-      "day": "06",
-      "month": "NOV",
-      "description": "Fri, 6 November 2026 - 18:30 - 19:30",
-      "image": "images/events/Quayside-Friday-Happy-Hour.jpg"
-    },
-    {
-      "title": "Dee DeWald Live at Fergo&#039;s Rhythm Bar at  Fergo’s Rhythm Bar in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/dee-dewald-live-at-fergos-rhythm-bar/",
-      "guid": "https://9ty9.co.za/events/dee-dewald-live-at-fergos-rhythm-bar/",
-      "pubDate": "Fri, 06 Nov 2026 18:00:00 +0000",
-      "dateStr": "2026-11-06",
-      "day": "06",
-      "month": "NOV",
-      "description": "Fri, 6 November 2026 - 20:00 - 22:00",
-      "image": "images/events/Fergos-6Nov2026.jfif"
-    },
-    {
-      "title": "Kerry Hiles Live at Quayside Pub at  Quayside Pub in St. Francis Bay",
-      "link": "https://9ty9.co.za/events/kerry-hiles-live-at-quayside-pub/",
-      "guid": "https://9ty9.co.za/events/kerry-hiles-live-at-quayside-pub/",
-      "pubDate": "Fri, 06 Nov 2026 18:00:00 +0000",
-      "dateStr": "2026-11-06",
-      "day": "06",
-      "month": "NOV",
-      "description": "Fri, 6 November 2026 - 20:00 - 23:00",
-      "image": "images/events/Quayside-6Nov2026-e1793656396208.jpg"
-    },
     {
       "title": "Jeffreys Bay Car Boot Sale at  Methodist Church of Jeffreys Bay in Jeffreys Bay",
       "link": "https://9ty9.co.za/events/jeffreys-bay-car-boot-sale-2026-11-07/",
@@ -3434,6 +3357,17 @@
       "month": "DEC",
       "description": "Mon, 7 December 2026 - 10:00 - 12:00",
       "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Die Kospot Monday Special - Chicken Schnitzel, Beesvleis Bredie and Frikkadelle en Mash at  Die Kospot in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/die-kospot-monday-special-chicken-schnitzel-beesvleis-bredie-and-frikkadelle-en-mash/",
+      "guid": "https://9ty9.co.za/events/die-kospot-monday-special-chicken-schnitzel-beesvleis-bredie-and-frikkadelle-en-mash/",
+      "pubDate": "Mon, 07 Dec 2026 09:00:00 +0000",
+      "dateStr": "2026-12-07",
+      "day": "07",
+      "month": "DEC",
+      "description": "Mon, 7 December 2026 - 11:00 - 13:00",
+      "image": "images/events/Kospot-7Dec2026.jpeg"
     },
     {
       "title": "Paint Your Own Tote Bag at Oppi Spektrum at  Oppi Spektrum Coffee Shop in Jeffreys Bay",
