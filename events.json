@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-08T01:44:39.936Z",
+  "lastUpdated": "2026-12-08T18:00:00.896Z",
   "source": "https://kougabusinessforum.com/rss",
-  "count": 312,
+  "count": 323,
   "events": [
     {
       "title": "The Gorge Artisans Market at  The Gorge Market in Gqeberha",
@@ -3433,6 +3433,127 @@
       "day": "10",
       "month": "DEC",
       "description": "Thu, 10 December 2026 - 14:00 - 16:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Tarryn Light Live at Legends at  Legends Sports Bar, Pizzeria and Grill in St. Francis Bay",
+      "link": "https://9ty9.co.za/events/tarryn-light-live-at-legends/",
+      "guid": "https://9ty9.co.za/events/tarryn-light-live-at-legends/",
+      "pubDate": "Thu, 10 Dec 2026 18:00:00 +0000",
+      "dateStr": "2026-12-10",
+      "day": "10",
+      "month": "DEC",
+      "description": "Thu, 10 December 2026 - 20:00 - 23:59",
+      "image": "https://9ty9.co.za/wp-content/uploads/2026/12/Legends-2Jan2027.jfif"
+    },
+    {
+      "title": "Woman&#039;s Nature Experience - Baviaanskloof: 11 - 14 December at  Baviaanskloof in Baviaanskloof",
+      "link": "https://9ty9.co.za/events/womans-nature-experience-baviaanskloof-11-14-december/",
+      "guid": "https://9ty9.co.za/events/womans-nature-experience-baviaanskloof-11-14-december/",
+      "pubDate": "Thu, 10 Dec 2026 22:00:00 +0000",
+      "dateStr": "2026-12-10",
+      "day": "10",
+      "month": "DEC",
+      "description": "Fri, 11 December 2026 - Mon, 14 December 2026 - All Day",
+      "image": "images/events/Go-Baviaans-14Dec2026.jpg"
+    },
+    {
+      "title": "Atletiek Kliniek – Laerskool Gamtoosvallei at  Laerskool Gamtoosvallei in Patensie",
+      "link": "https://9ty9.co.za/events/atletiek-kliniek-laerskool-gamtoosvallei/",
+      "guid": "https://9ty9.co.za/events/atletiek-kliniek-laerskool-gamtoosvallei/",
+      "pubDate": "Fri, 11 Dec 2026 06:00:00 +0000",
+      "dateStr": "2026-12-11",
+      "day": "11",
+      "month": "DEC",
+      "description": "Fri, 11 December 2026 - Sat, 12 December 2026 - 08:00 - 16:00",
+      "image": "https://9ty9.co.za/wp-content/uploads/2026/09/Laerskool-Gamtoosvallei-12Dec2026.jfif"
+    },
+    {
+      "title": "Friends of the Library Bookstore at  Newton Community Hall in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/friends-of-the-library-bookstore-2026-02-04-2026-02-06-2026-02-11-2026-02-13-2026-02-18-2026-02-20-2026-02-25-2026-02-27-2026-03-04-2026-03-06-2026-03-11-2026-03-13-2026-03-18-2026-03-20-09-2026-12-11/",
+      "guid": "https://9ty9.co.za/events/friends-of-the-library-bookstore-2026-02-04-2026-02-06-2026-02-11-2026-02-13-2026-02-18-2026-02-20-2026-02-25-2026-02-27-2026-03-04-2026-03-06-2026-03-11-2026-03-13-2026-03-18-2026-03-20-09-2026-12-11/",
+      "pubDate": "Fri, 11 Dec 2026 07:00:00 +0000",
+      "dateStr": "2026-12-11",
+      "day": "11",
+      "month": "DEC",
+      "description": "Fri, 11 December 2026 - 09:00 - 12:00",
+      "image": "images/events/Friends-of-the-Library.jpg"
+    },
+    {
+      "title": "AFSHOW at Cats Art Studio at  Cats Art Studio in Jeffreys Bay",
+      "link": "https://9ty9.co.za/events/afshow-at-cats-art-studio/",
+      "guid": "https://9ty9.co.za/events/afshow-at-cats-art-studio/",
+      "pubDate": "Fri, 11 Dec 2026 07:30:00 +0000",
+      "dateStr": "2026-12-11",
+      "day": "11",
+      "month": "DEC",
+      "description": "Fri, 11 December 2026 - 09:30 - 18:00",
+      "image": "images/events/Cats-12Dec2026.jpg"
+    },
+    {
+      "title": "Hankey North Library: Christmas Tree Decorating and Card Colouring at  Hankey North Library in Hankey",
+      "link": "https://9ty9.co.za/events/hankey-north-library-christmas-tree-decorating-and-card-colouring/",
+      "guid": "https://9ty9.co.za/events/hankey-north-library-christmas-tree-decorating-and-card-colouring/",
+      "pubDate": "Fri, 11 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-11",
+      "day": "11",
+      "month": "DEC",
+      "description": "Fri, 11 December 2026 - 10:00 - 12:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Kruisfontein Library: Making Christmas Tree Decorations at  Kruisfontein Library in Humansdorp",
+      "link": "https://9ty9.co.za/events/kruisfontein-library-making-christmas-tree-decorations/",
+      "guid": "https://9ty9.co.za/events/kruisfontein-library-making-christmas-tree-decorations/",
+      "pubDate": "Fri, 11 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-11",
+      "day": "11",
+      "month": "DEC",
+      "description": "Fri, 11 December 2026 - 10:00 - 12:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Loerie Library: Play With Building Blocks at  Loerie Library in Loerie",
+      "link": "https://9ty9.co.za/events/loerie-library-play-with-building-blocks/",
+      "guid": "https://9ty9.co.za/events/loerie-library-play-with-building-blocks/",
+      "pubDate": "Fri, 11 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-11",
+      "day": "11",
+      "month": "DEC",
+      "description": "Fri, 11 December 2026 - 10:00 - 12:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Patensie Library: Colouring and Building Blocks at  Patensie Library in Patensie",
+      "link": "https://9ty9.co.za/events/patensie-library-colouring-and-building-blocks/",
+      "guid": "https://9ty9.co.za/events/patensie-library-colouring-and-building-blocks/",
+      "pubDate": "Fri, 11 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-11",
+      "day": "11",
+      "month": "DEC",
+      "description": "Fri, 11 December 2026 - 10:00 - 12:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Thornhill Library: Making Paper Flowers and Animals at  Thornhill Library in Loerie",
+      "link": "https://9ty9.co.za/events/thornhill-library-making-paper-flowers-and-animals/",
+      "guid": "https://9ty9.co.za/events/thornhill-library-making-paper-flowers-and-animals/",
+      "pubDate": "Fri, 11 Dec 2026 08:00:00 +0000",
+      "dateStr": "2026-12-11",
+      "day": "11",
+      "month": "DEC",
+      "description": "Fri, 11 December 2026 - 10:00 - 12:00",
+      "image": "images/events/Library-15Jan2026.jpeg"
+    },
+    {
+      "title": "Ukhanyiso Library: Colouring Christmas Cards at  Ukhanyiso Library in Humansdorp",
+      "link": "https://9ty9.co.za/events/ukhanyiso-library-colouring-christmas-cards/",
+      "guid": "https://9ty9.co.za/events/ukhanyiso-library-colouring-christmas-cards/",
+      "pubDate": "Fri, 11 Dec 2026 09:00:00 +0000",
+      "dateStr": "2026-12-11",
+      "day": "11",
+      "month": "DEC",
+      "description": "Fri, 11 December 2026 - 11:00 - 13:00",
       "image": "images/events/Library-15Jan2026.jpeg"
     }
   ]
