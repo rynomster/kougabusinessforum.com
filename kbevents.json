@@ -1,20 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T08:56:09.027Z",
-  "count": 1,
-  "events": [
-    {
-      "summary": "Committee Meeting (TBC)",
-      "description": "Official KBF Event. Time and details TBA.",
-      "descriptionClean": "Official KBF Event. Time and details TBA.",
-      "location": "",
-      "link": "https://www.google.com/calendar/render?action=TEMPLATE&text=Committee%20Meeting%20(TBC)&dates=20261210T000000Z/20261211T000000Z&details=Official%20KBF%20Event.%20Time%20and%20details%20TBA.&location=",
-      "start": "2026-12-10T00:00:00.000Z",
-      "end": "2026-12-11T00:00:00.000Z",
-      "dateStr": "2026-12-10",
-      "day": "10",
-      "monthAbbr": "DEC",
-      "monthFull": "December",
-      "year": "2026"
-    }
-  ]
+  "lastUpdated": "2026-12-12T05:13:38.914Z",
+  "count": 0,
+  "events": []
 }
