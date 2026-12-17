@@ -1,74 +1,8 @@
 {
-  "lastUpdated": "2026-12-16T23:55:14.566Z",
+  "lastUpdated": "2026-12-17T05:28:42.118Z",
   "source": "https://kougabusinessforum.com/rss",
-  "count": 268,
+  "count": 262,
   "events": [
-    {
-      "title": "Wacky Water Park Grand Opening at  Wacky Waterpark in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/wacky-water-park-grand-opening/",
-      "guid": "https://9ty9.co.za/events/wacky-water-park-grand-opening/",
-      "pubDate": "Mon, 16 Nov 2026 08:00:00 +0000",
-      "dateStr": "2026-11-16",
-      "day": "16",
-      "month": "NOV",
-      "description": "Mon, 16 November 2026 - 10:00 - 17:00",
-      "image": "https://9ty9.co.za/wp-content/uploads/2026/10/Wacky-Water-Park-16Nov2026.jfif"
-    },
-    {
-      "title": "Black Sheep Bistro - Monday Specials at  Black Sheep Bistro in Aston Bay",
-      "link": "https://9ty9.co.za/events/black-sheep-bistro-monday-specials/",
-      "guid": "https://9ty9.co.za/events/black-sheep-bistro-monday-specials/",
-      "pubDate": "Mon, 16 Nov 2026 10:00:00 +0000",
-      "dateStr": "2026-11-16",
-      "day": "16",
-      "month": "NOV",
-      "description": "Mon, 16 November 2026 - 12:00 - 21:00",
-      "image": "https://9ty9.co.za/wp-content/uploads/2026/08/Blach-Sheep-Bistro-Monday-Specials2.jfif"
-    },
-    {
-      "title": "Flavour Fusion Mondays Dinner Deal at  De Viswijf in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/flavour-fusion-mondays-dinner-deal/",
-      "guid": "https://9ty9.co.za/events/flavour-fusion-mondays-dinner-deal/",
-      "pubDate": "Mon, 16 Nov 2026 15:00:00 +0000",
-      "dateStr": "2026-11-16",
-      "day": "16",
-      "month": "NOV",
-      "description": "Mon, 16 November 2026 - 17:00 - 21:00",
-      "image": "https://9ty9.co.za/wp-content/uploads/2026/08/DVW-Mon-Deal-1.jfif"
-    },
-    {
-      "title": "Curry Night at Nina&#039;s Real Food at  Nina&#039;s Real Food in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/curry-night-at-ninas-real-food/",
-      "guid": "https://9ty9.co.za/events/curry-night-at-ninas-real-food/",
-      "pubDate": "Mon, 16 Nov 2026 15:30:00 +0000",
-      "dateStr": "2026-11-16",
-      "day": "16",
-      "month": "NOV",
-      "description": "Mon, 16 November 2026 - 17:30 - 21:00",
-      "image": "images/events/Ninas-Curry-Monday.jpg"
-    },
-    {
-      "title": "Move Your Body Monday at St. Francis Brewery at  St. Francis Brewing Co. in St. Francis Bay",
-      "link": "https://9ty9.co.za/events/move-your-body-monday-at-st-francis-brewery/",
-      "guid": "https://9ty9.co.za/events/move-your-body-monday-at-st-francis-brewery/",
-      "pubDate": "Mon, 16 Nov 2026 15:30:00 +0000",
-      "dateStr": "2026-11-16",
-      "day": "16",
-      "month": "NOV",
-      "description": "Mon, 16 November 2026 - 17:30 - 18:30",
-      "image": "https://9ty9.co.za/wp-content/uploads/2026/11/St-Francis-Brewery-Mondays.jfif"
-    },
-    {
-      "title": "Die Kospot Monday Special - Chicken Schnitzel, Lamspastei and Tamatie Bredie at  Die Kospot in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/die-kospot-monday-special-chicken-schnitzel-lamspastei-and-tamatie-bredie/",
-      "guid": "https://9ty9.co.za/events/die-kospot-monday-special-chicken-schnitzel-lamspastei-and-tamatie-bredie/",
-      "pubDate": "Mon, 16 Nov 2026 09:00:00 +0000",
-      "dateStr": "2026-11-16",
-      "day": "16",
-      "month": "NOV",
-      "description": "Mon, 16 November 2026 - 11:00 - 13:00",
-      "image": "images/events/Kospot-16Nov2026.jpeg"
-    },
     {
       "title": "Fergo&#039;s Rhythm Bar: 500g Spare Ribs and Chips - Tuesday Special at  Fergo’s Rhythm Bar in Jeffreys Bay",
       "link": "https://9ty9.co.za/events/fergos-rhythm-bar-500g-spare-ribs-and-chips-tuesday-special/",
