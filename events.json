@@ -1,74 +1,8 @@
 {
-  "lastUpdated": "2026-12-19T21:05:16.254Z",
+  "lastUpdated": "2026-12-20T04:35:04.773Z",
   "source": "https://kougabusinessforum.com/rss",
-  "count": 239,
+  "count": 233,
   "events": [
-    {
-      "title": "Christmas Craft Market at  Old Grey Sports Club in Gqeberha",
-      "link": "https://9ty9.co.za/events/christmas-craft-market/",
-      "guid": "https://9ty9.co.za/events/christmas-craft-market/",
-      "pubDate": "Thu, 19 Nov 2026 07:00:00 +0000",
-      "dateStr": "2026-11-19",
-      "day": "19",
-      "month": "NOV",
-      "description": "Thu, 19 November 2026 - 09:00 - 19:00",
-      "image": "images/events/Christmas-Craft-Market-21Nov2026.jpg"
-    },
-    {
-      "title": "Master Crafty Chef Selection Night at JBay Craft Brewery at  Jeffreys Bay Craft Brewery (JBCB) in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/master-crafty-chef-selection-night-at-jbay-craft-brewery/",
-      "guid": "https://9ty9.co.za/events/master-crafty-chef-selection-night-at-jbay-craft-brewery/",
-      "pubDate": "Thu, 19 Nov 2026 16:00:00 +0000",
-      "dateStr": "2026-11-19",
-      "day": "19",
-      "month": "NOV",
-      "description": "Thu, 19 November 2026 - 18:00 - 20:00",
-      "image": "https://9ty9.co.za/wp-content/uploads/2026/11/JBCB-19Nov2026.jfif"
-    },
-    {
-      "title": "Gentle Hatha Yoga at The Studio at  The Studio in St. Francis Bay",
-      "link": "https://9ty9.co.za/events/gentle-hatha-yoga-at-the-studio-2/",
-      "guid": "https://9ty9.co.za/events/gentle-hatha-yoga-at-the-studio-2/",
-      "pubDate": "Thu, 19 Nov 2026 04:45:00 +0000",
-      "dateStr": "2026-11-19",
-      "day": "19",
-      "month": "NOV",
-      "description": "Thu, 19 November 2026 - 06:45 - 07:45",
-      "image": "images/events/The-Studio-Weekly-Yoga-Classes-1.jpg"
-    },
-    {
-      "title": "Gentle Hatha Yoga at River Club at  The River Club in St. Francis Bay",
-      "link": "https://9ty9.co.za/events/gentle-hatha-yoga-at-river-club/",
-      "guid": "https://9ty9.co.za/events/gentle-hatha-yoga-at-river-club/",
-      "pubDate": "Thu, 19 Nov 2026 06:30:00 +0000",
-      "dateStr": "2026-11-19",
-      "day": "19",
-      "month": "NOV",
-      "description": "Thu, 19 November 2026 - 08:30 - 09:30",
-      "image": "images/events/River-Club-Weekly-Yoga.jpg"
-    },
-    {
-      "title": "Grounding Yin Yoga at The Studio at  The Studio in St. Francis Bay",
-      "link": "https://9ty9.co.za/events/grounding-yin-yoga-at-the-studio/",
-      "guid": "https://9ty9.co.za/events/grounding-yin-yoga-at-the-studio/",
-      "pubDate": "Thu, 19 Nov 2026 15:00:00 +0000",
-      "dateStr": "2026-11-19",
-      "day": "19",
-      "month": "NOV",
-      "description": "Thu, 19 November 2026 - 17:00 - 18:00",
-      "image": "images/events/The-Studio-Weekly-Yoga-Classes.jpg"
-    },
-    {
-      "title": "Open Mic Night at The J Bar at  The J-Bar in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/open-mic-night-at-the-j-bar/",
-      "guid": "https://9ty9.co.za/events/open-mic-night-at-the-j-bar/",
-      "pubDate": "Thu, 19 Nov 2026 16:00:00 +0000",
-      "dateStr": "2026-11-19",
-      "day": "19",
-      "month": "NOV",
-      "description": "Thu, 19 November 2026 - 18:00 - 21:00",
-      "image": "images/events/JBar-19Nov2026.jpeg"
-    },
     {
       "title": "Christmas Craft Market at  Old Grey Sports Club in Gqeberha",
       "link": "https://9ty9.co.za/events/christmas-craft-market-3/",
