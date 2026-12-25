@@ -1,63 +1,8 @@
 {
-  "lastUpdated": "2026-12-24T22:40:43.821Z",
+  "lastUpdated": "2026-12-25T05:31:27.803Z",
   "source": "https://kougabusinessforum.com/rss",
-  "count": 205,
+  "count": 200,
   "events": [
-    {
-      "title": "Die Voortrekkers - Jeffreysbaai at  Evangeliese Gereformeerde (EG) Kerk Jeffreysbaai in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/die-voortrekkers-jeffreysbaai-15/",
-      "guid": "https://9ty9.co.za/events/die-voortrekkers-jeffreysbaai-15/",
-      "pubDate": "Tue, 24 Nov 2026 15:15:00 +0000",
-      "dateStr": "2026-11-24",
-      "day": "24",
-      "month": "NOV",
-      "description": "Tue, 24 November 2026 - 17:15 - 18:15",
-      "image": "images/events/Voortrekkers.jfif"
-    },
-    {
-      "title": "Lizelle Live at Savoy Pub and Grill: Steak Braai Special at  Savoy Hotel Pub &amp; Grill Jeffrey’s Bay in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/lizelle-live-at-savoy-pub-and-grill-steak-braai-special/",
-      "guid": "https://9ty9.co.za/events/lizelle-live-at-savoy-pub-and-grill-steak-braai-special/",
-      "pubDate": "Tue, 24 Nov 2026 16:00:00 +0000",
-      "dateStr": "2026-11-24",
-      "day": "24",
-      "month": "NOV",
-      "description": "Tue, 24 November 2026 - 18:00 - 21:00",
-      "image": "images/events/Savoy-24Nov2026.jpg"
-    },
-    {
-      "title": "Quiz Night at St. Francis Links at  St. Francis Links Clubhouse in St. Francis Bay",
-      "link": "https://9ty9.co.za/events/quiz-night-at-st-francis-links-3/",
-      "guid": "https://9ty9.co.za/events/quiz-night-at-st-francis-links-3/",
-      "pubDate": "Tue, 24 Nov 2026 16:00:00 +0000",
-      "dateStr": "2026-11-24",
-      "day": "24",
-      "month": "NOV",
-      "description": "Tue, 24 November 2026 - 18:00 - 20:00",
-      "image": "images/events/St-Francis-Links-8Dec2026.jfif"
-    },
-    {
-      "title": "Die Kospot Tuesday Special - Butter Chicken and Basmati Rys, Beesvleis Pastei and Spaghetti Bolognaise at  Die Kospot in Jeffreys Bay",
-      "link": "https://9ty9.co.za/events/die-kospot-tuesday-special-butter-chicken-and-basmati-rys-beesvleis-pastei-and-spaghetti-bolognaise/",
-      "guid": "https://9ty9.co.za/events/die-kospot-tuesday-special-butter-chicken-and-basmati-rys-beesvleis-pastei-and-spaghetti-bolognaise/",
-      "pubDate": "Tue, 24 Nov 2026 09:00:00 +0000",
-      "dateStr": "2026-11-24",
-      "day": "24",
-      "month": "NOV",
-      "description": "Tue, 24 November 2026 - 11:00 - 13:00",
-      "image": "images/events/Kospot-24Nov2026.jpeg"
-    },
-    {
-      "title": "Cue-Day Social Pool Competition at Legends at  Legends Sports Bar, Pizzeria and Grill in St. Francis Bay",
-      "link": "https://9ty9.co.za/events/cue-day-social-pool-competition-at-legends/",
-      "guid": "https://9ty9.co.za/events/cue-day-social-pool-competition-at-legends/",
-      "pubDate": "Tue, 24 Nov 2026 16:00:00 +0000",
-      "dateStr": "2026-11-24",
-      "day": "24",
-      "month": "NOV",
-      "description": "Tue, 24 November 2026 - 18:00 - 21:00",
-      "image": "images/events/Legends-29Nov2026.jpeg"
-    },
     {
       "title": "Friends of the Library Bookstore at  Newton Community Hall in Jeffreys Bay",
       "link": "https://9ty9.co.za/events/friends-of-the-library-bookstore-2026-02-04-2026-02-06-2026-02-11-2026-02-13-2026-02-18-2026-02-20-2026-02-25-2026-02-27-2026-03-04-2026-03-06-2026-03-11-2026-03-13-2026-03-18-2026-03-20-20-2026-11-25/",
